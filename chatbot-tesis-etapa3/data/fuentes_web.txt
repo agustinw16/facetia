@@ -1,0 +1,169 @@
+# =============================================================================
+# FUENTES WEB DEL BOT — paginas de facet.unt.edu.ar que se revisan cada viernes
+# =============================================================================
+#
+# COMO USAR ESTE ARCHIVO:
+# - Cada linea es UNA pagina: el link y, despues del #, datos de referencia.
+# - ACTIVA: la linea EMPIEZA con el link -> el bot sigue esa pagina.
+# - DESACTIVADA: la linea empieza con "# " y despues el link -> el bot NO la sigue.
+#
+# - Para que el bot NO siga una pagina: agrega "# " al principio de su linea.
+#   NO borres la linea: si la borras, el script la toma como pagina nueva y te la
+#   vuelve a anotar al final del archivo.
+# - Para que el bot SI la siga: borra el "# " del principio de su linea.
+# - Para agregar una pagina a mano: pega su link en una linea nueva.
+#
+# PAGINAS NUEVAS: si la FACET publica una pagina que no esta en esta lista, el script
+# la anota sola al FINAL del archivo, DESACTIVADA. Revisala y, si te sirve, activala.
+# Las demas lineas que empiezan con # son comentarios: el script las ignora.
+#
+# DATOS DE REFERENCIA (al 2026-11-09):
+# - act.     = ultima vez que alguien modifico la pagina en la web
+# - palabras = cuanto texto tiene (sin contar los PDF)
+# - PDF      = cuantos PDF enlaza (resoluciones, calendarios, etc.)
+# - CASI SIN TEXTO = menos de 20 palabras: suele ser una pagina de links o imagenes
+# - en: X    = seccion del sitio a la que pertenece
+#
+# Ordenadas de la mas reciente a la mas vieja: las de abajo suelen estar abandonadas.
+# Total: 112 paginas.
+
+
+# ===== Ultima modificacion en 2026 (16) =====
+https://www.facet.unt.edu.ar/concursos-docentes/                                                        # Concursos Docentes | act. 2026-10-19 | 506 palabras | 47 PDF
+https://www.facet.unt.edu.ar/pago-de-tramites/                                                          # Pago de Trámites | act. 2026-10-09 | 196 palabras
+https://www.facet.unt.edu.ar/autoridades/                                                               # Autoridades | act. 2026-09-21 | 758 palabras
+https://www.facet.unt.edu.ar/servicio-de-reservas/                                                      # Servicio de Reservas | act. 2026-09-07 | 517 palabras | 3 PDF
+https://www.facet.unt.edu.ar/calendario-academico-facet/                                                # Calendario Académico | act. 2026-08-24 | 283 palabras | 4 PDF
+https://www.facet.unt.edu.ar/relaciones-internacionales-1/                                              # Área de Relaciones Internacionales | act. 2026-08-10 | 599 palabras
+https://www.facet.unt.edu.ar/tutoria-estudiantil/                                                       # Tutoría Estudiantil | act. 2026-08-10 | 319 palabras
+https://www.facet.unt.edu.ar/departamento-de-fisica/                                                    # Departamento de Física | act. 2026-07-31 | 14 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/oferta-academica-facet/                                                    # OFERTA ACADÉMICA | act. 2026-06-28 | 431 palabras
+https://www.facet.unt.edu.ar/alumnos-facet/                                                             # Alumnos | act. 2026-06-19 | 88 palabras
+https://www.facet.unt.edu.ar/telefonos-importantes/                                                     # Teléfonos importantes | act. 2026-06-16 | 59 palabras | 1 PDF
+https://www.facet.unt.edu.ar/                                                                           # Home | act. 2026-05-27 | 199 palabras | 2 PDF
+https://www.facet.unt.edu.ar/ingresantes-2024-pre-inscripcion-presentacion-de-la-documentacion/         # Información de interés para Ingresantes | act. 2026-03-27 | 285 palabras
+https://www.facet.unt.edu.ar/vinculacion/                                                               # VINCULACIÓN TECNOLÓGICA | act. 2026-03-18 | 1644 palabras
+https://www.facet.unt.edu.ar/logo-facet-y-planilla-facet/                                               # Logo FACET y Plantilla FACET | act. 2026-03-12 | 20 palabras
+https://www.facet.unt.edu.ar/docentes/                                                                  # DOCENTES | act. 2026-03-12 | 0 palabras | CASI SIN TEXTO
+
+# ===== Ultima modificacion en 2025 (23) =====
+https://www.facet.unt.edu.ar/departamentos/                                                             # Departamentos | act. 2025-08-29 | 116 palabras
+https://www.facet.unt.edu.ar/diseno-de-iluminacion-facet/                                               # Diseño de Iluminación | act. 2025-07-31 | 71 palabras
+https://www.facet.unt.edu.ar/licenciatura-en-informatica/                                               # Licenciatura en Informática | act. 2025-07-31 | 79 palabras
+https://www.facet.unt.edu.ar/licenciatura-fisica/                                                       # Licenciatura en Física | act. 2025-07-31 | 73 palabras
+https://www.facet.unt.edu.ar/ingenieria-quimica/                                                        # Ingeniería Química | act. 2025-07-31 | 71 palabras
+https://www.facet.unt.edu.ar/ingenieria-mecanica/                                                       # Ingeniería Mecánica | act. 2025-07-31 | 53 palabras
+https://www.facet.unt.edu.ar/ingenieria-industrial/                                                     # Ingeniería Industrial | act. 2025-07-31 | 45 palabras
+https://www.facet.unt.edu.ar/ingenieria-geodesica-y-geofisica/                                          # Ingeniería Geodésica y Geofísica | act. 2025-07-31 | 54 palabras
+https://www.facet.unt.edu.ar/ingenieria-en-informatica-facet/                                           # Ingeniería en Informática | act. 2025-07-31 | 74 palabras
+https://www.facet.unt.edu.ar/ingenieria-en-computacion/                                                 # Ingeniería en Computación | act. 2025-07-31 | 51 palabras
+https://www.facet.unt.edu.ar/ingenieria-electronica/                                                    # Ingeniería Electrónica | act. 2025-07-31 | 52 palabras
+https://www.facet.unt.edu.ar/ingenieria-electrica/                                                      # Ingeniería Eléctrica | act. 2025-07-31 | 39 palabras
+https://www.facet.unt.edu.ar/ingenieria-civil/                                                          # Ingeniería Civil | act. 2025-07-31 | 52 palabras
+https://www.facet.unt.edu.ar/ingenieria-biomedica/                                                      # Ingeniería Biomédica | act. 2025-07-31 | 74 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarerafacet/                                                 # Ingeniería Azucarera | act. 2025-07-31 | 35 palabras
+https://www.facet.unt.edu.ar/agrimensura-facet/                                                         # Agrimensura | act. 2025-07-31 | 78 palabras
+https://www.facet.unt.edu.ar/tecnicatura-universitaria-en-fisica-ambiental/                             # Tecnicatura Universitaria en Física Ambiental | act. 2025-07-31 | 52 palabras
+https://www.facet.unt.edu.ar/tecnicatura-universitaria-en-fisica/                                       # Tecnicatura Universitaria en Física | act. 2025-07-31 | 33 palabras
+https://www.facet.unt.edu.ar/tecnicatura-universitaria-en-tecnologia-azucarera-e-industrias-derivadas/  # Tecnicatura Universitaria en Tecnología Azucarera e Industrias Derivadas | act. 2025-07-31 | 41 palabras
+https://www.facet.unt.edu.ar/programador-universitario/                                                 # Programador Universitario | act. 2025-07-31 | 35 palabras
+https://www.facet.unt.edu.ar/repositorio-de-reglamentos/                                                # Repositorio de Reglamentos | act. 2025-05-07 | 81 palabras | 9 PDF
+https://www.facet.unt.edu.ar/graduados-facet/                                                           # Graduados | act. 2025-03-24 | 175 palabras
+https://www.facet.unt.edu.ar/informacion-de-interes/                                                    # Información de interés | act. 2025-03-05 | 196 palabras | 2 PDF
+
+# ===== Ultima modificacion en 2024 (18) =====
+https://www.facet.unt.edu.ar/ingreso-facet/                                                             # Ingreso | act. 2024-12-02 | 1070 palabras | 5 PDF
+https://www.facet.unt.edu.ar/preguntas-frecuentes-ingreso/                                              # Preguntas Frecuentes | act. 2024-10-18 | 616 palabras | 1 PDF
+https://www.facet.unt.edu.ar/material-sitios-web/                                                       # Material | act. 2024-08-30 | 107 palabras | 5 PDF
+https://www.facet.unt.edu.ar/curso-de-nivelacion-en-matematica/                                         # Curso de Nivelación en Matemática: Agosto 2024 | act. 2024-08-21 | 634 palabras
+https://www.facet.unt.edu.ar/prueba-de-suficiencia/                                                     # Prueba de Suficiencia en Matemática: Agosto 2024 | act. 2024-08-09 | 229 palabras | 1 PDF
+https://www.facet.unt.edu.ar/mes-de-la-ingenieria/                                                      # Mes de la ingeniería | act. 2024-05-31 | 240 palabras
+https://www.facet.unt.edu.ar/alta-del-correo-electronico-o-de-los-sitios-web-del-centro-herrera/        # Alta del Correo Electrónico o de los Sitios Web del Centro Herrera | act. 2024-05-06 | 86 palabras | 2 PDF
+https://www.facet.unt.edu.ar/mesa-especial-y-o-libre/                                                   # Mesa Especial y/o Libre | act. 2024-04-22 | 66 palabras
+https://www.facet.unt.edu.ar/conectar-facet/                                                            # Conectar FACET | act. 2024-04-10 | 198 palabras
+https://www.facet.unt.edu.ar/mujeres-que-inspiran/                                                      # Mujeres que Inspiran | act. 2024-04-09 | 769 palabras
+https://www.facet.unt.edu.ar/accion-social-para-estudiantes-aspe/                                       # Acción Social para Estudiantes – ASPE | act. 2024-04-09 | 207 palabras
+https://www.facet.unt.edu.ar/secretaria-administrativa/                                                 # Secretaría de Asuntos Administrativos | act. 2024-03-20 | 100 palabras
+https://www.facet.unt.edu.ar/2-prueba-de-suficiencia-marzo-2024/                                        # 2° Prueba de Suficiencia: Marzo 2024 | act. 2024-03-11 | 237 palabras | 1 PDF
+https://www.facet.unt.edu.ar/requisitos-y-documentacion-para-ingresar-a-la-facet/                       # Requisitos y Documentación para ingresar a la FACET | act. 2024-03-04 | 184 palabras
+https://www.facet.unt.edu.ar/academica/                                                                 # Secretaría Académica | act. 2024-02-29 | 111 palabras
+https://www.facet.unt.edu.ar/extension/                                                                 # Secretaría de Gestión y Extensión | act. 2024-02-29 | 483 palabras
+https://www.facet.unt.edu.ar/no-docentes/                                                               # NO DOCENTES | act. 2024-02-28 | 0 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/recien-graduado-tramites/                                                  # Recién Graduado – Trámites | act. 2024-02-22 | 424 palabras | 1 PDF
+
+# ===== Ultima modificacion en 2023 (6) =====
+https://www.facet.unt.edu.ar/diplomatura-universitaria-en-logistica/                                    # Diplomatura Universitaria en Logística y Gestión de la Cadena de Abastecimiento | act. 2023-08-11 | 1673 palabras
+https://www.facet.unt.edu.ar/llamado-a-presentacion-de-ofertas/                                         # LLAMADO A PRESENTACION DE OFERTAS | act. 2023-08-11 | 132 palabras
+https://www.facet.unt.edu.ar/departamento-de-ingenieria-de-procesos-y-gestion-industrial/               # Departamento de Ingeniería de Procesos y Gestión Industrial | act. 2023-08-01 | 18 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/departamento-de-geodesia-y-topografia/                                     # Departamento de Geodesia y Topografía | act. 2023-04-20 | 23 palabras
+https://www.facet.unt.edu.ar/licenciatura-en-matematica/                                                # Licenciatura en Matemática | act. 2023-04-20 | 93 palabras
+https://www.facet.unt.edu.ar/salon-de-usos-multiples/                                                   # Salón de Usos Múltiples | act. 2023-04-20 | 44 palabras
+
+# ===== Ultima modificacion en 2022 (9) =====
+https://www.facet.unt.edu.ar/direccion-alumnos-facet/                                                   # Dirección Alumnos | act. 2022-12-23 | 220 palabras
+https://www.facet.unt.edu.ar/departamento-de-mecanica/                                                  # Departamento de Mecánica | act. 2022-11-08 | 92 palabras
+https://www.facet.unt.edu.ar/area-de-formacion-docente/                                                 # Área de Formación Docente | act. 2022-10-13 | 107 palabras
+https://www.facet.unt.edu.ar/departamento-de-electricidad-electronica-y-computacion/                    # Departamento de Electricidad, Electrónica y Computación | act. 2022-07-04 | 21 palabras
+https://www.facet.unt.edu.ar/test1/                                                                     # test1 | act. 2022-05-23 | 549 palabras
+https://www.facet.unt.edu.ar/secretaria-de-bienestar-estudiantil/                                       # Secretaría de Bienestar Estudiantil | act. 2022-05-16 | 229 palabras
+https://www.facet.unt.edu.ar/cedite/                                                                    # CEDITE | act. 2022-03-25 | 359 palabras
+https://www.facet.unt.edu.ar/protocolos-de-bioseguridad-para-examenes-presenciales/                     # PROTOCOLOS DE BIOSEGURIDAD PARA EXÁMENES PRESENCIALES | act. 2022-03-15 | 131 palabras | 1 PDF
+https://www.facet.unt.edu.ar/actualizacion-de-protocolo-2022-ante-casos-de-covid-19/                    # Actualización de Protocolo 2022 ante casos de COVID-19 | act. 2022-03-10 | 31 palabras | 1 PDF
+
+# ===== Ultima modificacion en 2021 (3) =====
+https://www.facet.unt.edu.ar/carreras-de-grado/                                                         # Carreras de Grado | act. 2021-12-08 | 133 palabras
+https://www.facet.unt.edu.ar/standpunkte-del-saber/                                                     # Standpunkte del Saber | act. 2021-11-12 | 157 palabras | 1 PDF
+https://www.facet.unt.edu.ar/carreras-cortas/                                                           # Carreras de Pregrado o Cortas | act. 2021-10-01 | 71 palabras
+
+# ===== Ultima modificacion en 2020 (13) =====
+https://www.facet.unt.edu.ar/facet-virtual-2/                                                           # FACET Virtual | act. 2020-11-23 | 155 palabras
+https://www.facet.unt.edu.ar/area-de-comunicacion/                                                      # Área de Comunicación | act. 2020-11-19 | 136 palabras
+https://www.facet.unt.edu.ar/institutos/                                                                # Institutos | act. 2020-09-24 | 1564 palabras
+https://www.facet.unt.edu.ar/siu-guarani-acceso/                                                        # SIU Guaraní – Acceso | act. 2020-09-05 | 111 palabras
+https://www.facet.unt.edu.ar/compras/                                                                   # Compras | act. 2020-09-05 | 15 palabras | 5 PDF | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/la-facultad/                                                               # La Facultad | act. 2020-09-03 | 477 palabras
+https://www.facet.unt.edu.ar/exactas-para-todos/                                                        # Programa Radial “Exactas para Todos” | act. 2020-09-02 | 143 palabras
+https://www.facet.unt.edu.ar/club-de-ingenio/                                                           # Club de Ingenio | act. 2020-09-02 | 81 palabras
+https://www.facet.unt.edu.ar/club-de-robotica/                                                          # Club de Robótica | act. 2020-08-25 | 98 palabras
+https://www.facet.unt.edu.ar/pasantias-y-ofertas-laborales/                                             # PASANTÍAS Y OFERTAS LABORALES | act. 2020-08-20 | 374 palabras
+https://www.facet.unt.edu.ar/centro-de-estudiantes/                                                     # Centro de Estudiantes | act. 2020-08-07 | 386 palabras
+https://www.facet.unt.edu.ar/guia-para-estudiantes/                                                     # GUÍA PARA ESTUDIANTES | act. 2020-08-05 | 0 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/desarrollos-acciones-covid-19/                                             # Desarrollos / Acciones – COVID 19 | act. 2020-05-15 | 219 palabras
+
+# ===== Ultima modificacion en 2019 (1) =====
+https://www.facet.unt.edu.ar/historia/                                                                  # Historia | act. 2019-10-01 | 148 palabras
+
+# ===== Ultima modificacion en 2018 (1) =====
+https://www.facet.unt.edu.ar/muestra-exactas-para-todos/                                                # Muestra “Exactas para Todos” | act. 2018-06-04 | 324 palabras
+
+# ===== Ultima modificacion en 2017 (2) =====
+https://www.facet.unt.edu.ar/instituto-de-estructuras/                                                  # Institutos | act. 2017-05-15 | 41 palabras
+https://www.facet.unt.edu.ar/intranet/                                                                  # Intranet | act. 2017-03-02 | 39 palabras | 3 PDF
+
+# ===== Ultima modificacion en 2016 (1) =====
+https://www.facet.unt.edu.ar/pasantias/                                                                 # PASANTÍAS 2016 | act. 2016-06-13 | 145 palabras
+
+# ===== Ultima modificacion en 2015 (2) =====
+https://www.facet.unt.edu.ar/alumnos/webalumnos/                                                        # Web Alumnos | act. 2015-12-30 | 24 palabras | en: Alumnos
+https://www.facet.unt.edu.ar/ingreso-tecnicatura-aguilares-2014/                                        # Tecnicatura Universitaria en Tecnología Azucarera e Industrias Derivadas en el Sur de la Provincia | act. 2015-06-17 | 342 palabras
+
+# ===== Ultima modificacion en 2014 (2) =====
+https://www.facet.unt.edu.ar/resoluciones/                                                              # Resoluciones | act. 2014-06-30 | 0 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/conferencias-charlas-arte-y-festejos/                                      # Centenario FACET | act. 2014-05-29 | 240 palabras
+
+# ===== Ultima modificacion en 2010 (15) =====
+https://www.facet.unt.edu.ar/galeria/                                                                   # Galería de imágenes | act. 2010-07-30 | 1 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/noticias/                                                                  # Noticias | act. 2010-07-29 | 0 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/webmail/                                                                   # WebMail | act. 2010-07-29 | 15 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/uvt-cooperadora/                                                           # UVT – Cooperadora | act. 2010-07-29 | 16 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/gestion-docentes/                                                          # Gestión Docentes | act. 2010-07-29 | 15 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/transferencia-y-extension/conv-cartas-acuerdo/                             # Conv.-Cartas Acuerdo | act. 2010-07-29 | 576 palabras | en: Transf. y Extensión
+https://www.facet.unt.edu.ar/transferencia-y-extension/                                                 # Transf. y Extensión | act. 2010-07-29 | 4 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/investigacion/                                                             # Investigación | act. 2010-07-29 | 105 palabras
+https://www.facet.unt.edu.ar/alumnos/                                                                   # Alumnos | act. 2010-07-29 | 36 palabras
+https://www.facet.unt.edu.ar/enlaces/                                                                   # Enlaces | act. 2010-07-29 | 48 palabras
+https://www.facet.unt.edu.ar/educacion-a-distancia/                                                     # Educación a Distancia | act. 2010-07-29 | 32 palabras
+https://www.facet.unt.edu.ar/acreditacion/                                                              # Acreditación | act. 2010-07-29 | 26 palabras
+https://www.facet.unt.edu.ar/capacitacion/                                                              # Capacitación | act. 2010-07-29 | 10 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/administracion/                                                            # Administración | act. 2010-07-29 | 17 palabras | CASI SIN TEXTO
+https://www.facet.unt.edu.ar/mision/                                                                    # Misión | act. 2010-07-29 | 105 palabras

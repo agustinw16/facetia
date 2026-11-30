@@ -113,10 +113,11 @@ def mostrar_resumen(datos):
     - Fuentes en la base que ya no estan en data/raw/ (quedaron de cargas viejas).
     No detecta si un archivo fue EDITADO: para eso, ante la duda, recargar con --reset.
     '''
+    # rglob + ruta relativa: igual que cargar_documentos.py (incluye data/raw/web/).
     en_disco = {
-        archivo.name
-        for archivo in CARPETA_DOCUMENTOS.iterdir()
-        if archivo.suffix.lower() in EXTENSIONES_SOPORTADAS
+        archivo.relative_to(CARPETA_DOCUMENTOS).as_posix()
+        for archivo in CARPETA_DOCUMENTOS.rglob("*")
+        if archivo.is_file() and archivo.suffix.lower() in EXTENSIONES_SOPORTADAS
     } if CARPETA_DOCUMENTOS.exists() else set()
     en_base = set(fragmentos_por_fuente.keys())
 

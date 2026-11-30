@@ -56,3 +56,8 @@ chromadb==0.5.20
 # Lector de PDFs. Extrae el texto de los archivos PDF que cargues en data/raw/
 # para poder cortarlo en chunks y embeberlo.
 pypdf==5.1.0
+
+# === NUEVO: ingesta semanal desde la web de la FACET === 
+# Convierte el HTML de las paginas web en texto limpio (incluye tablas). 
+# La usa scripts/actualizar_web.py. El bot en si no la usa. 
+beautifulsoup4==4.12.3 

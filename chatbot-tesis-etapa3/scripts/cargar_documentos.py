@@ -191,8 +191,10 @@ def main():
         print(f"[INGESTA] No existe la carpeta {CARPETA_DOCUMENTOS}. Crea la carpeta y pone documentos.")
         return
 
-    # 2) Listamos los archivos (ignoramos .gitkeep y subcarpetas).
-    archivos = [a for a in CARPETA_DOCUMENTOS.iterdir() if a.is_file() and a.name != ".gitkeep"]
+    # 2) Listamos los archivos, INCLUIDAS las subcarpetas (ej: data/raw/web/).
+    #    rglob("*") recorre data/raw/ y todas sus subcarpetas (iterdir() solo veia el primer nivel).
+    #    sorted() para que el orden de carga sea siempre el mismo.
+    archivos = sorted(a for a in CARPETA_DOCUMENTOS.rglob("*") if a.is_file() and a.name != ".gitkeep")
 
     if not archivos:
         print(f"[INGESTA] No hay documentos en {CARPETA_DOCUMENTOS}. Agrega PDFs/TXT/MD y volve a correr.")
@@ -202,11 +204,17 @@ def main():
 
     # 3) Procesamos archivo por archivo.
     for archivo in archivos:
-        print(f"[INGESTA] Procesando: {archivo.name}")
+        # Nombre RELATIVO a data/raw/ (ej: "web/pago-de-tramites.md").
+        # Usamos la ruta y no solo el nombre para que dos archivos con el mismo nombre
+        # en carpetas distintas no se pisen en la base vectorial.
+        # as_posix() usa "/" tambien en Windows: asi los IDs son iguales en tu PC y en Render.
+        nombre = archivo.relative_to(CARPETA_DOCUMENTOS).as_posix()
+
+        print(f"[INGESTA] Procesando: {nombre}")
 
         texto = leer_texto_de_archivo(archivo)
         if not texto.strip():
-            print(f"  [SKIP] Sin texto extraible: {archivo.name}")
+            print(f"  [SKIP] Sin texto extraible: {nombre}")
             continue
 
         # Troceamos el documento. Si tiene formato "## pregunta" (ej:
@@ -227,8 +235,8 @@ def main():
 
         # Armamos los datos que espera vector_db.guardar_chunks.
         # id unico por chunk: "nombrearchivo-indice" (asi re-cargar ACTUALIZA, no duplica).
-        ids = [f"{archivo.name}-{i}" for i in range(len(fragmentos))]
-        metadatos = [{"fuente": archivo.name} for _ in fragmentos]
+        ids = [f"{nombre}-{i}" for i in range(len(fragmentos))]
+        metadatos = [{"fuente": nombre} for _ in fragmentos]
 
         # Guardamos en ChromaDB.
         vector_db.guardar_chunks(
