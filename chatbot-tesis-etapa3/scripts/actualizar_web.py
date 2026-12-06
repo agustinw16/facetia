@@ -3,13 +3,16 @@ r'''
 QUE HACE:
 1) Lee la lista de paginas (data/fuentes_web.txt) y separa las ACTIVAS (el bot las
    sigue) de las DESACTIVADAS (lineas con "# " adelante: ya las revisaste y no las queres).
-2) Le pide al sitio de la FACET TODAS sus paginas, usando la API de WordPress
-   (son solo 2 consultas en total, no una por pagina).
+2) Le pide a la FACET TODAS sus paginas, usando la API de WordPress: al sitio
+   principal y a cada SUBSITIO de la lista SUBSITIOS (la FACET usa WordPress
+   Multisite: cada carrera tiene su propio WordPress, invisible desde el sitio
+   principal; ver el comentario de SUBSITIOS mas abajo). Son pocas consultas por
+   sitio (2-3), no una por pagina.
 3) Por cada pagina activa: convierte el HTML en texto limpio y lo guarda
    en data/raw/web/<nombre-de-la-pagina>.md
 4) Borra los archivos de paginas que desactivaste o sacaste de la lista.
-5) Si el sitio tiene paginas NUEVAS (que no estan en la lista), las anota al final de
-   fuentes_web.txt, DESACTIVADAS, para que las revises. Nunca entran solas al bot.
+5) Si algun sitio tiene paginas NUEVAS (que no estan en la lista), las anota al final
+   de fuentes_web.txt, DESACTIVADAS, para que las revises. Nunca entran solas al bot.
 
 NO convierte nada en vectores: de eso se encarga cargar_documentos.py (en Render,
 durante el build). Por eso este script NO necesita la clave de OpenAI.
@@ -30,6 +33,7 @@ Si guardaramos la fecha de descarga, el archivo cambiaria todas las semanas.
 
 # Importacion de modulos
 '''
+hashlib: para acortar nombres de archivo demasiado largos (ver nombre_de_archivo).
 re: expresiones regulares, para limpiar espacios repetidos.
 time: para esperar entre un intento y otro cuando el sitio no responde.
 html.unescape: traduce codigos HTML como "&#8211;" a su caracter (para los titulos).
@@ -39,6 +43,7 @@ urllib.parse.urlparse: separa un link en partes (dominio, ruta...). Lo usamos pa
 requests: para pedirle las paginas a la API de WordPress (ya estaba instalada).
 bs4.BeautifulSoup: convierte el HTML de la pagina en texto (libreria NUEVA).
 '''
+import hashlib
 import re
 import time
 from html import unescape
@@ -54,8 +59,27 @@ ARCHIVO_FUENTES = Path("data/fuentes_web.txt")
 # Carpeta donde se guardan las paginas convertidas a texto.
 CARPETA_SALIDA = Path("data/raw/web")
 
-# Direccion de la API de WordPress que devuelve las paginas del sitio.
-API_PAGINAS = "https://www.facet.unt.edu.ar/wp-json/wp/v2/pages"
+# Direccion base del sitio principal de la FACET.
+SITIO_PRINCIPAL = "https://www.facet.unt.edu.ar"
+
+# SUBSITIOS: la FACET usa WordPress Multisite. Cada carrera (y algunas areas) tiene
+# su PROPIO WordPress independiente, en una sub-direccion del mismo dominio
+# (ej: facet.unt.edu.ar/ingelectrica/), con su propia API, invisible desde el sitio
+# principal. El sitemap y la API del sitio principal NO los mencionan: por eso hay
+# que listarlos a mano aca. Si la FACET crea una carrera nueva con su propio
+# subsitio, hay que agregar su direccion a esta lista (no se descubren solos).
+SUBSITIOS = [
+    "ingelectrica", "cic", "ingelectronica", "ingindustrial", "ingmecanica",
+    "ingenieriaquimica", "ingbiomedica", "ingcomputacion", "ingenieria-azucarera",
+    "agrimensura", "geodesia-geofisica", "licinformatica", "licfisica",
+    "tecfisica", "tecfisicaambiental", "programadoruniversitario",
+    "disenoiluminacion", "ingenieriainformatica", "tecnicatura-azucarera",
+    "licenciaturamatematica",
+    "celefe", "cyt", "posgrado", "revistacet", "tiitucuman", "ingreso",
+]
+
+# Todos los sitios a consultar: el principal + cada subsitio.
+SITIOS = [SITIO_PRINCIPAL] + [f"{SITIO_PRINCIPAL}/{slug}" for slug in SUBSITIOS]
 
 # Nos identificamos ante el sitio con un nombre generico (buena practica).
 CABECERAS = {"User-Agent": "ChatbotTesisFACET/1.0 (actualizacion semanal)"}
@@ -117,14 +141,20 @@ def leer_fuentes():
     return activos, desactivados
 
 
-def pedir_tanda(tanda):
+def pedir_tanda(sitio, tanda):
     '''
-    Pide UNA tanda de hasta 100 paginas a la API de WordPress, con reintentos.
+    Pide UNA tanda de hasta 100 paginas a la API de WordPress de UN sitio, con
+    reintentos.
 
     Si el sitio no responde (se cayo, tarda mas de 60 segundos o devuelve un error),
     espera ESPERA_ENTRE_INTENTOS segundos y vuelve a probar, hasta INTENTOS veces.
-    Si falla todas las veces, deja pasar el error y el script se corta SIN tocar
-    ningun archivo: preferimos eso a guardar una actualizacion a medias.
+    Si falla todas las veces, deja pasar el error: quien llama decide si eso corta
+    TODO el script (sitio principal) o si solo se saltea ESE sitio (subsitios).
+
+    Parametros:
+        sitio: direccion base del sitio (ej: "https://www.facet.unt.edu.ar" o
+               "https://www.facet.unt.edu.ar/ingelectrica").
+        tanda: numero de pagina de resultados (1, 2, 3...).
 
     Devuelve:
         la respuesta de la API (las paginas y el encabezado X-WP-TotalPages).
@@ -132,7 +162,7 @@ def pedir_tanda(tanda):
     for intento in range(1, INTENTOS + 1):
         try:
             respuesta = requests.get(
-                API_PAGINAS,
+                f"{sitio}/wp-json/wp/v2/pages",
                 params={"per_page": 100, "page": tanda, "_fields": "link,title,modified,content"},
                 headers=CABECERAS,
                 timeout=60,
@@ -145,15 +175,15 @@ def pedir_tanda(tanda):
         # demora (timeout) y respuestas de error.
         except requests.RequestException as error:
             if intento == INTENTOS:
-                raise   # era el ultimo intento: "raise" solo relanza el mismo error y corta el script
-            print(f"  [REINTENTO] El sitio no respondio (intento {intento} de {INTENTOS}): {error}")
+                raise   # era el ultimo intento: "raise" solo relanza el mismo error
+            print(f"  [REINTENTO] {sitio} no respondio (intento {intento} de {INTENTOS}): {error}")
             print(f"  [REINTENTO] Esperando {ESPERA_ENTRE_INTENTOS} segundos para volver a probar...")
             time.sleep(ESPERA_ENTRE_INTENTOS)
 
 
-def descargar_todas_las_paginas():
+def descargar_paginas_de_sitio(sitio):
     '''
-    Pide TODAS las paginas publicadas del sitio a la API de WordPress.
+    Pide TODAS las paginas publicadas de UN sitio (el principal o un subsitio).
 
     La API devuelve como maximo 100 paginas por consulta, asi que pedimos de a
     "tandas" (page=1, page=2...). El encabezado X-WP-TotalPages de la respuesta
@@ -165,7 +195,7 @@ def descargar_todas_las_paginas():
     paginas = {}
     tanda = 1
     while True:
-        respuesta = pedir_tanda(tanda)
+        respuesta = pedir_tanda(sitio, tanda)
 
         for pagina in respuesta.json():
             paginas[normalizar(pagina["link"])] = pagina
@@ -174,6 +204,34 @@ def descargar_todas_las_paginas():
         if tanda >= total_tandas:
             break
         tanda += 1
+    return paginas
+
+
+def descargar_todas_las_paginas():
+    '''
+    Pide TODAS las paginas publicadas de TODOS los sitios (el principal + cada
+    subsitio de SUBSITIOS) y las junta en un solo diccionario.
+
+    Si el SITIO PRINCIPAL no responde (agoto los reintentos), se corta todo el
+    script sin tocar ningun archivo: ahi vive la mayoria del contenido, una falla
+    ahi es grave. Si un SUBSITIO no responde, en cambio, se lo saltea con un
+    aviso y se sigue con el resto: son 26 sitios independientes, no tiene sentido
+    perder la actualizacion de todos por uno solo que este caido. Sus paginas
+    simplemente no apareceran en el resultado de esta corrida, y main() las deja
+    como estaban (no las borra: ver el manejo de "pagina is None" mas abajo).
+
+    Devuelve:
+        diccionario {link: pagina}, con las paginas de todos los sitios que
+        respondieron.
+    '''
+    paginas = descargar_paginas_de_sitio(SITIO_PRINCIPAL)
+
+    for sitio in SITIOS[1:]:
+        try:
+            paginas.update(descargar_paginas_de_sitio(sitio))
+        except requests.RequestException as error:
+            print(f"  [AVISO] Subsitio no disponible, se saltea esta corrida: {sitio} ({error})")
+
     return paginas
 
 
@@ -229,15 +287,33 @@ def titulo_de(pagina):
     return unescape(pagina["title"]["rendered"]).strip()
 
 
+# Windows no deja rutas de mas de 260 caracteres (salvo que se habilite una opcion
+# especial). Algunas paginas viejas de WordPress tienen un "slug" gigante (el titulo
+# completo convertido en URL): sin este limite, el nombre de archivo solo ya se come
+# los 260 caracteres y el script se cae con un FileNotFoundError al guardarlo.
+MAX_LARGO_NOMBRE = 100
+
+
 def nombre_de_archivo(link):
     '''
     Arma el nombre del archivo a partir de la direccion de la pagina.
     Ej: ".../pago-de-tramites/"              -> "pago-de-tramites.md"
         ".../departamentos/fisica/"          -> "departamentos_fisica.md"
         "https://www.facet.unt.edu.ar/" (inicio) -> "inicio.md"
+
+    Si el nombre resultante supera MAX_LARGO_NOMBRE caracteres, lo recorta y le
+    agrega un hash corto del nombre completo. El hash evita que dos paginas
+    distintas que recorten igual (mismo principio, title gigante parecido)
+    terminen pisandose en el mismo archivo.
     '''
     ruta = urlparse(link).path.strip("/")
-    return (ruta.replace("/", "_") or "inicio") + ".md"
+    nombre = ruta.replace("/", "_") or "inicio"
+
+    if len(nombre) > MAX_LARGO_NOMBRE:
+        hash_corto = hashlib.md5(nombre.encode("utf-8")).hexdigest()[:8]
+        nombre = f"{nombre[:MAX_LARGO_NOMBRE]}_{hash_corto}"
+
+    return nombre + ".md"
 
 
 def anotar_paginas_nuevas(paginas, conocidas):

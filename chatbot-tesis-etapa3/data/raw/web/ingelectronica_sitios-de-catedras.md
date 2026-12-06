@@ -1,0 +1,44 @@
+# Sitios de Cátedras
+Fuente: https://www.facet.unt.edu.ar/ingelectronica/sitios-de-catedras/
+Ultima modificacion en la web: 29/08/2019
+
+- Circuitos Eléctricos I
+- Circuitos Eléctricos II
+- Circuitos Eléctricos III
+- Mediciones Eléctricas
+- Materiales Eléctricos
+- Electrónica I
+- Electrónica II
+- Electrónica III
+- Electrónica IV
+- Instalaciones Eléctricas
+- Dispositivos Electrónicos
+- Señales eléctricas
+- Electromagnetismo I
+- Máquinas Eléctricas
+- Sistemas de Control I
+- Procesamiento Digital de Señales
+- Administración de Proyectos
+- Gestión Ambiental, Salud Ocupacional y Seguridad
+- Diseño lógico I
+- Laboratorio de Microprocesadores
+- Electrónica de comunicaciones I
+- Electrónica de potencia
+- Sistemas de control II
+- Técnicas de alta tensión
+- Sistemas analógicos I
+- Introducción a la transmisión de datos
+- Sistemas con microprocesadores y microcontroladores
+- Electromagnetismo II
+- Electrónica industrial
+- Electrónica para procesamiento
+- Instrumentación industrial
+- Introducción a sistemas de tiempo discreto
+- Optoelectrónica I
+- Sistemas de comunicaciones
+- Fundamentos de redes de computadoras
+- Sistemas de comunicaciones digitales I
+- Accionamientos eléctricos
+- Sistemas dinámicos no lineales
+- Análisis y diseño de circuitos integrados digitales
+- Prueba de Suficiencia de Inglés

@@ -1,0 +1,75 @@
+# Cátedras / Materias
+Fuente: https://www.facet.unt.edu.ar/ingbiomedica/catedras-materias/
+Ultima modificacion en la web: 31/03/2024
+
+Acceso a las aulas virtuales de las asignaturas en FACET Virtual
+
+- Asignaturas | Año | Cuatrimestre
+- CALCULO I | 1 | Primero
+- ALGEBRA Y GEOMETRIA ANALITICA | 1 | Primero
+- FISICA I | 1 | Primero
+- FISICA EXPERIMENTAL I | 1 | Primero
+- FUNDAMENTOS DE QUIMICA GENERAL | 1 | Primero
+- CALCULO II | 1 | Segundo
+- ELEMENTOS DE ALGEBRA LINEAL | 1 | Segundo
+- FISICA II | 1 | Segundo
+- LABORATORIO DE FISICA II
+- INFORMATICA | 1 | Segunda
+- SISTEMAS DE REPRESENTACION | 1 | Segundo
+- CALCULO III | 2 | Indistinto
+- FISICA III | 2 | Indistinto
+- LABORATORIO DE FISICA III | 2 | Indistinto
+- CIRCUITOS ELECTRICOS I | 2 | Indistinto
+- QUIMICA ORGANICA | 2 | Primero
+- ANATOMIA PARA INGENIEROS | 2 | Primero
+- CALCULO IV | 2 | Indistinto
+- PROBABILIDAD Y ESTADISTICA | 2 | Segundo
+- CIRCUITOS ELECTRICOS II | 2 | Indistinto
+- BIOLOGIA PARA INGENIEROS | 2 | Segundo
+- TECNICAS Y HERRAMIENTAS DE COMPUTACION | 2 | Segundo
+- MATERIALES ELECTRICOS | 3 | Primero
+- CIRCUITOS ELECTRICOS III | 3 | Indistinto
+- ELECTRONICA I | 3 | Indistinto
+- FISIOLOGIA | 3 | Anual
+- DISPOSITIVOS ELECTRONICOS | 3 | Segundo
+- MATERIALES Y DISPOSITIVOS ELECTRONICOS | 3 | Segundo
+- CATEDRA ABIERTA | 3 | Primero
+- IDIOMA INGLES | 3 | Indistinto
+- ELECTRONICA II | 3 | Indistinto
+- ELECTRONICA III | 3 | Segundo
+- METODOS NUMERICOS | 3 | Segundo
+- CALCULO V | 3 | Segundo
+- TRANSDUCTORES BIOMEDICOS | 4 | Primero
+- INSTRUMENTACION BIOMEDICA | 4 | Primero
+- INGENIERIA CLINICA I | 4 | Primero
+- INFORMATICA MEDICA | 4 | Primero
+- INTRODUCCION A LA BIOINGENIERIA | 4 | Segundo
+- INGENIERIA CLINICA II | 4 | Segundo
+- BIOMATERIALES | 4 | Segundo
+- INGENIERIA Y MEDICINA LEGAL | 4 | Segundo
+- ECONOMIA Y ORGANIZACION INDUSTRIAL | 5 | Primero
+- BIOMECANICA | 5 | Indistinto
+- BIOTELEMETRIA | 5 | Indistinto
+- EVALUACION DE TECNOLOGIA MEDICA | 5 | Indistinto
+- SISTEMAS DINAMICOS NO LINEALES | 5 | Indistinto
+- PROTECCION DE LA PROPIEDAD INTELECTUAL | 5 | Indistinto
+- PROPIEDADES DIELECTRICAS DE SUSPENSIONES | 5 | Indistinto
+- MICROBIOLOGIA CUANTITATIVA | 5 | Indistinto
+- ESTIMULACION CARDIACA | 5 | Indistinto
+- IMPEDANCIMETRIA BIOMEDICA | 5 | Indistinto
+- BIORREOLOGIA | 5 | Indistinto
+- PROCESAMIENTO DIGITAL DE SEÑALES | 5 | Indistinto
+- SISTEMAS DE CONTROL I | 5 | Indistinto
+- ADMINISTRACION DE PROYECTOS | 5 | Indistinto
+- DISEÑO DE AMPLIFICADORES OPERACIONALES | 5 | Indistinto
+- DISEÑO LOGICO I | 5 | Indistinto
+- INGENIERIA CLINICA AVANZADA | 5 | Indistinto
+- QUÍMICA BIOLÓGICA I | 5 | Indistinto
+- INSTRUMENTACION VIRTUAL I | 5 | Indistinto
+- ELECTRONICA IV | 5 | Indistinto
+- OPTOELECTRONICA I | 5 | Indistinto
+- SISTEMAS ANALOGICOS I | 5 | Indistinto
+- SISTEMAS ANALOGICOS II | 5 | Indistinto
+- FISICA NUCLEAR | 5 | Indistinto
+- PROYECTO DE GRADUACION | 5 | Indistinto
+- PRÁCTICA PROFESIONAL SUPERVISADA | 5 | Segundo

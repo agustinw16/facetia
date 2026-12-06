@@ -167,3 +167,486 @@ https://www.facet.unt.edu.ar/acreditacion/                                      
 https://www.facet.unt.edu.ar/capacitacion/                                                              # Capacitación | act. 2010-07-29 | 10 palabras | CASI SIN TEXTO
 https://www.facet.unt.edu.ar/administracion/                                                            # Administración | act. 2010-07-29 | 17 palabras | CASI SIN TEXTO
 https://www.facet.unt.edu.ar/mision/                                                                    # Misión | act. 2010-07-29 | 105 palabras
+
+
+# ===== PAGINAS NUEVAS DETECTADAS (revisar) =====
+# Para que el bot siga una de estas paginas, borra el "# " del principio de su linea.
+https://www.facet.unt.edu.ar/ingelectrica/autoridades/                                                # Autoridades | act. 2026-07-30 | 56 palabras
+https://www.facet.unt.edu.ar/ingelectrica/perfil-del-egresado/                                        # Perfil del Egresado | act. 2022-09-20 | 211 palabras
+https://www.facet.unt.edu.ar/ingelectrica/                                                            # Home | act. 2024-04-16 | 279 palabras
+https://www.facet.unt.edu.ar/cic/becas/                                                               # BECAS, CONCURSOS Y CONVENIOS | act. 2026-11-05 | 1527 palabras
+https://www.facet.unt.edu.ar/cic/carrera/practicas-profesionales-supervisadas/empresas-con-convenio-de-pps-con-la-facet/ # Empresas con convenio de PPS con la FaCET | act. 2025-02-26 | 308 palabras
+https://www.facet.unt.edu.ar/cic/1280-2/                                                              #  | act. 2022-10-04 | 1076 palabras
+https://www.facet.unt.edu.ar/cic/visitas/                                                             # Visitas a Obras – Congresos – Otras actividades | act. 2026-08-04 | 1216 palabras
+https://www.facet.unt.edu.ar/cic/carrera/estadisticas/                                                # Estadísticas | act. 2015-03-09 | 66 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/economia-y-evaluacion-de-proyectos/                      # ECONOMIA Y EVALUACION DE PROYECTOS | act. 2015-03-08 | 555 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/organizacion-y-conduccion-de-obras/                      # ORGANIZACIÓN Y CONDUCCIÓN DE OBRAS | act. 2015-03-08 | 654 palabras
+https://www.facet.unt.edu.ar/cic/carrera/practicas-profesionales-supervisadas/pps-en-desarrollo/      # PPS en Desarrollo | act. 2015-03-08 | 79 palabras
+https://www.facet.unt.edu.ar/cic/carrera/practicas-profesionales-supervisadas/pps-realizadas/         # PPS Realizadas | act. 2025-02-26 | 111 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/calculo-iii/                                             # CÁLCULO III | act. 2015-03-08 | 633 palabras
+https://www.facet.unt.edu.ar/cic/carrera/proyectos/proyectos-en-desarrollo/                           # PF en Desarrollo | act. 2015-03-08 | 65 palabras
+https://www.facet.unt.edu.ar/cic/carrera/proyectos/proyectos-realizados/                              # PF Realizados | act. 2026-12-03 | 6338 palabras
+https://www.facet.unt.edu.ar/cic/carrera/plan-de-estudio/                                             # Plan de Estudios | act. 2015-03-10 | 6317 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/algebra-y-geometria-analitica/                           # ALGEBRA Y GEOMETRÍA ANALÍTICA | act. 2015-03-08 | 605 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/calculo-i/                                               # CÁLCULO I | act. 2015-03-08 | 871 palabras
+https://www.facet.unt.edu.ar/cic/contacto/                                                            # Contacto | act. 2023-05-11 | 39 palabras
+https://www.facet.unt.edu.ar/cic/carrera/practicas-profesionales-supervisadas/reglamento-pps/         # Reglamento PPS | act. 2025-02-26 | 1267 palabras
+https://www.facet.unt.edu.ar/cic/carrera/proyectos/proyecto-final/                                    # Reglamento PF | act. 2017-04-24 | 1357 palabras
+https://www.facet.unt.edu.ar/cic/enlaces/                                                             # Enlaces | act. 2015-03-10 | 42 palabras
+https://www.facet.unt.edu.ar/cic/asignaturas/                                                         # Asignaturas y docentes | act. 2026-10-25 | 1667 palabras
+https://www.facet.unt.edu.ar/cic/carrera/titulo/                                                      # Título | act. 2015-03-09 | 332 palabras
+https://www.facet.unt.edu.ar/cic/carrera/objetivos/                                                   # Objetivos | act. 2015-03-06 | 78 palabras
+https://www.facet.unt.edu.ar/cic/carrera/ingenieria-civil/                                            # ¿Ingeniería Civil? | act. 2016-05-16 | 636 palabras
+https://www.facet.unt.edu.ar/cic/comision-academica/                                                  # Comisión Académica | act. 2026-12-01 | 149 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-de-quimica-general-e-inorganica/              # Lab. de Química General e Inorgánica | act. 2017-08-14 | 34 palabras
+https://www.facet.unt.edu.ar/ingelectronica/gabinete-de-informatica-ii/                               # Gab. de Informática II | act. 2017-08-14 | 35 palabras
+https://www.facet.unt.edu.ar/ingelectronica/gabinete-de-informatica-i/                                # Gab. de Informática I | act. 2017-08-14 | 66 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-de-procesamiento-digital-de-la-informacion/   # Lab. de Procesamiento Digital de la Información | act. 2017-08-14 | 195 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-de-tecnicas-digitales/                        # Lab. de Técnicas Digitales | act. 2017-08-14 | 71 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-de-redes/                                     # Lab. de redes | act. 2017-08-14 | 121 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-docente-de-electronica/                       # Lab. Docente de Electrónica | act. 2017-08-14 | 33 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorio-de-fisica/                                    # Lab. de Física | act. 2017-08-14 | 39 palabras
+https://www.facet.unt.edu.ar/ingelectronica/laboratorios/                                             # Laboratorios | act. 2017-08-15 | 72 palabras
+https://www.facet.unt.edu.ar/ingelectronica/docentes/                                                 # Docentes | act. 2026-08-25 | 770 palabras
+https://www.facet.unt.edu.ar/ingelectronica/menciones/                                                # Menciones | act. 2017-08-01 | 24 palabras
+https://www.facet.unt.edu.ar/ingelectronica/autoridades/                                              # Autoridades | act. 2026-08-05 | 112 palabras
+https://www.facet.unt.edu.ar/ingelectronica/reglamentos/                                              # Reglamentos | act. 2026-10-10 | 26 palabras
+https://www.facet.unt.edu.ar/ingelectronica/sitios-de-catedras/                                       # Sitios de Cátedras | act. 2019-08-29 | 171 palabras
+https://www.facet.unt.edu.ar/ingelectronica/plan-de-asignaturas-correlativas/                         # Plan de Asignaturas Correlativas | act. 2019-09-04 | 23 palabras
+https://www.facet.unt.edu.ar/ingelectronica/campo-laboral/                                            # Campo Laboral | act. 2017-08-01 | 64 palabras
+https://www.facet.unt.edu.ar/ingelectronica/plan-de-estudios/                                         # Plan de Estudios | act. 2020-04-29 | 398 palabras
+https://www.facet.unt.edu.ar/ingelectronica/                                                          # Home | act. 2026-12-03 | 189 palabras
+https://www.facet.unt.edu.ar/ingindustrial/programas-analiticos/                                      # PROGRAMAS ANALÍTICOS | act. 2026-11-12 | 123 palabras
+https://www.facet.unt.edu.ar/ingindustrial/cuerpo-docente/                                            # CUERPO DOCENTE | act. 2026-11-12 | 1099 palabras
+https://www.facet.unt.edu.ar/ingindustrial/practica-profesional-supervisada/                          # PRÁCTICA PROFESIONAL SUPERVISADA | act. 2026-08-06 | 167 palabras
+https://www.facet.unt.edu.ar/ingindustrial/ingresantes/                                               # INGRESANTES | act. 2026-08-06 | 434 palabras
+https://www.facet.unt.edu.ar/ingindustrial/proyectos-de-graduacion/                                   # PROYECTO DE GRADUACIÓN | act. 2026-08-06 | 103 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/programas/                                 # Programas | act. 2021-05-20 | 112 palabras
+https://www.facet.unt.edu.ar/ingindustrial/organigrama/direccion/                                     # Dirección | act. 2026-08-06 | 35 palabras
+https://www.facet.unt.edu.ar/ingindustrial/organigrama/calendario-academico/                          # Calendario Academico | act. 2026-08-06 | 108 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/5-ano/                                     # 5° Año | act. 2017-06-03 | 441 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/4-ano/                                     # 4° Año | act. 2017-06-03 | 255 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/3-ano/                                     # 3° Año | act. 2017-06-06 | 508 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/2-ano/                                     # 2° Año | act. 2017-06-03 | 490 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/1o-ano/                                    # 1º Año | act. 2017-06-03 | 264 palabras
+https://www.facet.unt.edu.ar/ingindustrial/que-es-el-ingeniero-industrial/perfil-del-ingeniero-industrial/ # Perfil del ingeniero industrial | act. 2020-04-21 | 267 palabras
+https://www.facet.unt.edu.ar/ingindustrial/que-es-el-ingeniero-industrial/que-es-la-ingenieria/       # ¿Que es la ingenieria? | act. 2017-06-05 | 140 palabras
+https://www.facet.unt.edu.ar/ingindustrial/que-es-el-ingeniero-industrial/                            # INGENIERO INDUSTRIAL | act. 2017-06-06 | 124 palabras
+https://www.facet.unt.edu.ar/ingindustrial/contacto/                                                  # CONTACTO | act. 2025-04-25 | 37 palabras
+https://www.facet.unt.edu.ar/ingindustrial/plan-de-estudio/                                           # PLAN DE ESTUDIO | act. 2026-09-02 | 146 palabras
+https://www.facet.unt.edu.ar/ingindustrial/que-es-el-ingeniero-industrial/incumbencias/               # Incumbencias | act. 2017-06-05 | 376 palabras
+https://www.facet.unt.edu.ar/ingindustrial/                                                           # Home | act. 2024-06-11 | 79 palabras
+https://www.facet.unt.edu.ar/ingmecanica/autoridadesacad/                                             # Autoridades Académicas | act. 2026-11-07 | 101 palabras
+https://www.facet.unt.edu.ar/ingmecanica/guia-practicas-profesionales-supervisadas/                   # Guía Prácticas Profesionales Supervisadas | act. 2026-06-01 | 26 palabras
+https://www.facet.unt.edu.ar/ingmecanica/guia-proyectos-finales/                                      # Guía Proyectos Finales | act. 2026-11-07 | 23 palabras
+https://www.facet.unt.edu.ar/ingmecanica/accesos-web-a-catedras/                                      # Accesos web a cátedras | act. 2016-04-11 | 75 palabras
+https://www.facet.unt.edu.ar/ingmecanica/programas-analiticos/                                        # Programas Analíticos | act. 2017-04-23 | 185 palabras
+https://www.facet.unt.edu.ar/ingmecanica/cuerpo-docente/                                              # Cuerpo Docente del Departamento de Mecánica | act. 2025-07-25 | 802 palabras
+https://www.facet.unt.edu.ar/ingmecanica/fotos/                                                       # Fotos | act. 2025-07-25 | 715 palabras
+https://www.facet.unt.edu.ar/ingmecanica/plan-de-estudios/                                            # Plan de estudios | act. 2023-06-19 | 609 palabras
+https://www.facet.unt.edu.ar/ingmecanica/campo-ocupacional/                                           # Campo ocupacional | act. 2015-11-30 | 145 palabras
+https://www.facet.unt.edu.ar/ingmecanica/perfil-del-egresado/                                         # Perfil del egresado | act. 2015-11-30 | 122 palabras
+https://www.facet.unt.edu.ar/ingmecanica/autoridades/                                                 # Autoridades Departamentales | act. 2025-06-19 | 89 palabras
+https://www.facet.unt.edu.ar/ingmecanica/                                                             # Home | act. 2025-06-19 | 182 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/acceso-a-siu-guarani/                        # SIU GUARANÍ 3 | act. 2022-03-08 | 121 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/actividades-reservadas/               # Perfil y A. Reservadas | act. 2018-10-26 | 173 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/intercambio/                              # Becas e Intercambio | act. 2026-11-03 | 825 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/materias-optativas/                       # Materias Optativas | act. 2026-08-24 | 221 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/la-ingenieria-quimica/                       # La Ingeniería Química | act. 2025-05-23 | 839 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/direccion/                                # Dirección | act. 2026-11-27 | 117 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/normativa/normativa-de-carrera/                        # Normativa de Carrera | act. 2026-04-09 | 76 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/normativa/normativa-de-facultad/                       # Normativa de Facultad | act. 2026-04-09 | 180 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/normativa/normativa-general/                           # Normativa Nacional | act. 2026-04-10 | 44 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/enlaces-de-interes/                          # Enlaces de Interés | act. 2025-05-22 | 58 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/programas-de-asignaturas/             # Programas | act. 2026-06-08 | 172 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/calendario-academico/                     # Calendario Académico | act. 2026-03-16 | 137 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/contacto/                                              # Contacto | act. 2025-05-22 | 121 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/novedades/                                             # Novedades | act. 2026-03-09 | 62 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/plantillas/                                  # Plantillas | act. 2022-08-12 | 39 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/sitios-de-materias/                          # Sitios de Materias | act. 2023-08-23 | 106 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/servicios/                                             # Servicios | act. 2023-08-31 | 21 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/normativa/                                             # Normativa | act. 2026-04-10 | 298 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/correlativas/                         # Correlativas | act. 2025-09-11 | 51 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/trabajo-final/                            # Trabajo Final | act. 2026-11-25 | 422 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/practicas-de-fabrica/                     # Prácticas de Fábrica | act. 2026-06-12 | 245 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/horarios/                                 # Horarios | act. 2026-11-03 | 31 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/responsables/                             # Responsables | act. 2026-09-16 | 407 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/organizacion/                                          # Organización | act. 2023-08-01 | 26 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/exigencias-adicionales/               # Exigencias Adicionales | act. 2022-02-04 | 177 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/5-ano/                                # 5° Año | act. 2020-02-03 | 451 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/4-ano/                                # 4° Año | act. 2020-02-03 | 349 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/3-ano/                                # 3° Año | act. 2020-02-03 | 295 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/2-ano/                                # 2° Año | act. 2020-02-03 | 332 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/contenidos-minimos/                   # 1° Año | act. 2020-02-03 | 416 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/plan-de-estudios/                                      # Plan de Estudios | act. 2024-04-25 | 114 palabras
+https://www.facet.unt.edu.ar/ingenieriaquimica/                                                       # Página de inicio | act. 2026-03-09 | 338 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/5165-2/                                                     # Ingreso | act. 2023-04-20 | 22 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/proyecto-de-graduacion/                                     # Proyecto de Graduación | act. 2026-08-06 | 437 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/practicas-profesionales/                                    # Practicas profesionales | act. 2026-08-06 | 592 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/areas-de-conocimiento/                                      # Áreas de Conocimiento | act. 2017-08-03 | 4030 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/enlaces-de-interes/                                         # Enlaces de interés | act. 2024-03-31 | 39 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/resoluciones-acreditaciones/                                # Resoluciones y Acreditaciones | act. 2021-08-03 | 40 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/graduados/                                                  # Graduados | act. 2026-08-04 | 80 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/catedras-materias/                                          # Cátedras / Materias | act. 2024-03-31 | 538 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/campo-ocupacional/                                          # Campo ocupacional | act. 2017-03-21 | 164 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/perfil-del-egresado/                                        # Perfil del egresado | act. 2024-03-31 | 763 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/contacto/                                                   # Contacto | act. 2017-03-29 | 46 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/cuerpo-docente/                                             # Cuerpo docente | act. 2026-08-06 | 333 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/institucional/                                              # Autoridades | act. 2026-08-18 | 148 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/plan-de-estudios/                                           # Plan de estudios | act. 2017-08-03 | 878 palabras
+https://www.facet.unt.edu.ar/ingbiomedica/                                                            # Inicio | act. 2026-08-04 | 416 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/galeria-ingresantes/                                      # galeria-ingresantes | act. 2026-05-15 | 26 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/ingresantes/                                              # Ingresantes | act. 2026-05-15 | 35 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/modelos-de-notas-e-informes/                              # Modelos de notas e informes | act. 2026-10-28 | 70 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/constancias/                                              # Constancia de examen | act. 2023-03-09 | 55 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/                                                          # Home | act. 2023-04-20 | 196 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/sitios-de-catedras/                               # Sitios de Cátedras | act. 2022-10-30 | 127 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-gab-de-informatica-ii/             # Equipamiento Principal – Laboratorio de Software | act. 2018-05-16 | 194 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-electronica/                # Equipamiento Principal – Lab. de Electrónica | act. 2018-05-16 | 279 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-fisica/                     # Equipamiento Principal – Lab. de Física | act. 2014-03-31 | 388 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-microprocesadores/          # Equipamiento Principal – Lab. de Microprocesadores | act. 2018-05-16 | 301 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-quimica/                    # Equipamiento Principal – Lab. de Química | act. 2014-03-31 | 62 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-redes/                      # Equipamiento Principal – Lab. de Redes | act. 2018-05-16 | 1088 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-inteligencia-artificial/       # Equipamiento Principal – Lab. Inteligencia Artificial | act. 2018-05-16 | 90 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-proc-dig-de-la-inf/            # Equipamiento Principal – Lab. Proc. Dig. de la Inf. | act. 2018-05-16 | 110 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-lab-de-tec-dig/                    # Equipamiento Principal – Lab. de Técnicas Digitales | act. 2014-03-31 | 221 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/equipamiento-principal-gab-de-informatica-i/              # Equipamiento Principal – Gab. de Computación I | act. 2018-05-16 | 150 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/novedades-3/                                              # Novedades | act. 2014-05-03 | 1192 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/lab-de-quimica-gral-e-inorganica/            # Lab. de Química Gral. e Inorgánica | act. 2014-04-27 | 40 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/enlaces-2/                                                # Enlaces | act. 2022-11-12 | 182 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-fisica/                       # Lab. de Fisica | act. 2014-04-09 | 42 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-docente-de-electronica/          # Lab. Docente de Electrónica | act. 2018-05-16 | 88 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/gabinete-de-informatica-ii/                  # Laboratorio de Software | act. 2018-05-16 | 38 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/gabinete-de-informatica-i/                   # Gab. de Computación I | act. 2018-05-16 | 71 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-microprocesadores/            # Lab. de Microprocesadores | act. 2022-11-05 | 69 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-procesamiento-digital-de-la-informacion/ # Lab. de Procesamiento Digital de la Información | act. 2022-11-12 | 200 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-tecnicas-digitales/           # Lab. de Técnicas Digitales | act. 2014-04-08 | 75 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-inteligencia-artificial/      # Lab. de Inteligencia Artificial | act. 2018-05-16 | 66 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/laboratorio-de-redes/                        # Lab. de Redes | act. 2014-04-08 | 126 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/plan-de-asignaturas-correlativas/                 # Plan de Asignaturas Correlativas | act. 2025-08-20 | 752 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/plan-de-estudios-2005-modificado/                 # Plan de Estudios | act. 2021-10-05 | 512 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/docentes/                                                 # Docentes | act. 2022-10-30 | 523 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/                                                  # Carrera | act. 2014-09-24 | 23 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/reglamentos/                                      # Reglamentos | act. 2015-11-30 | 21 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/laboratorios/                                             # Laboratorios | act. 2018-05-17 | 30 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/carrera/campo-laboral/                                    # Campo Laboral | act. 2014-05-03 | 296 palabras
+https://www.facet.unt.edu.ar/ingcomputacion/autoridades/                                              # Autoridades | act. 2026-07-31 | 90 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarera/contacto/                                           # Contacto | act. 2021-11-26 | 47 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarera/perfil-profesional/                                 # Perfil profesional | act. 2021-11-25 | 124 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarera/incumbencias-profesionales/                         # Incumbencias profesionales | act. 2021-11-25 | 196 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarera/                                                    # Página de inicio | act. 2024-03-27 | 36 palabras
+https://www.facet.unt.edu.ar/ingenieria-azucarera/autoridades/                                        # Autoridades | act. 2026-10-14 | 52 palabras
+https://www.facet.unt.edu.ar/agrimensura/actividades-especificas-del-ing-agrimensor/                  # Actividades Específicas del Ing. Agrimensor | act. 2014-08-25 | 151 palabras
+https://www.facet.unt.edu.ar/agrimensura/quienes-la-pueden-ejercer/                                   # ¿Quiénes la pueden ejercer? | act. 2014-08-25 | 76 palabras
+https://www.facet.unt.edu.ar/agrimensura/asignaturas-por-modulos/                                     # Asignaturas por Módulos | act. 2014-08-26 | 503 palabras
+https://www.facet.unt.edu.ar/agrimensura/                                                             # Home | act. 2021-11-04 | 105 palabras
+https://www.facet.unt.edu.ar/agrimensura/higiene-y-seguridad-laboral/                                 # Higiene y Seguridad Laboral | act. 2013-04-25 | 877 palabras
+https://www.facet.unt.edu.ar/agrimensura/geografia-fisica-y-geomorfologia/                            # Geografía Física y Geomorfologia | act. 2013-04-25 | 980 palabras
+https://www.facet.unt.edu.ar/agrimensura/exigencia-adicional-idioma-ingles/                           # Exigencia Adicional Idioma Ingles | act. 2013-04-25 | 521 palabras
+https://www.facet.unt.edu.ar/agrimensura/evaluacion-de-proyecto/                                      # Evaluación de Proyecto | act. 2013-04-25 | 874 palabras
+https://www.facet.unt.edu.ar/agrimensura/conversacion-de-idioma-ingles/                               # Conversación de Idioma Inglés | act. 2013-04-25 | 380 palabras
+https://www.facet.unt.edu.ar/agrimensura/ciencia-tecnologia-y-sociedad/                               # Ciencia, Tecnología y Sociedad | act. 2013-04-25 | 449 palabras
+https://www.facet.unt.edu.ar/agrimensura/cartografia/                                                 # Cartografia | act. 2013-04-25 | 951 palabras
+https://www.facet.unt.edu.ar/agrimensura/ingenieria-ambiental/                                        # Ingeniería Ambiental | act. 2013-04-25 | 1062 palabras
+https://www.facet.unt.edu.ar/agrimensura/41-optimizacion-de-sistemas-de-gestion/                      # Optimización de sistemas de gestión | act. 2013-04-25 | 618 palabras
+https://www.facet.unt.edu.ar/agrimensura/40-valuaciones/                                              # Valuaciones | act. 2013-04-25 | 684 palabras
+https://www.facet.unt.edu.ar/agrimensura/39-mediciones-especiales/                                    # Mediciones Especiales | act. 2013-04-25 | 1051 palabras
+https://www.facet.unt.edu.ar/agrimensura/38-tecnicas-satelitales/                                     # Técnicas Satelitales | act. 2013-04-25 | 866 palabras
+https://www.facet.unt.edu.ar/agrimensura/37-sistemas-de-informacion-territorial/                      # Sistemas de Información Territorial | act. 2013-04-25 | 743 palabras
+https://www.facet.unt.edu.ar/agrimensura/36-catastro/                                                 # Catastro | act. 2013-04-25 | 562 palabras
+https://www.facet.unt.edu.ar/agrimensura/35-deslindes-limite-y-mensura/                               # Deslindes, limite y mensura | act. 2013-04-25 | 701 palabras
+https://www.facet.unt.edu.ar/agrimensura/34-fotogrametria-ii/                                         # Fotogrametría II | act. 2013-04-25 | 665 palabras
+https://www.facet.unt.edu.ar/agrimensura/33-geodesia/                                                 # Geodesia | act. 2013-04-25 | 1044 palabras
+https://www.facet.unt.edu.ar/agrimensura/32-agrimensura-legal-ii/                                     # Agrimensura Legal II | act. 2013-04-25 | 1281 palabras
+https://www.facet.unt.edu.ar/agrimensura/31-economia/                                                 # Economía | act. 2013-04-25 | 867 palabras
+https://www.facet.unt.edu.ar/agrimensura/30-geofisica-y-geomorfologia/                                # Geofisica y Geomorfologia | act. 2013-04-25 | 1125 palabras
+https://www.facet.unt.edu.ar/agrimensura/29-fotogrametria/                                            # Fotogrametria | act. 2013-04-25 | 835 palabras
+https://www.facet.unt.edu.ar/agrimensura/28-astronomia/                                               # Astronomia | act. 2013-04-25 | 829 palabras
+https://www.facet.unt.edu.ar/agrimensura/27-agrimensura-legal/                                        # Agrimensura Legal I | act. 2013-04-25 | 1193 palabras
+https://www.facet.unt.edu.ar/agrimensura/25-vias-de-comunicacion/                                     # Vías de Comunicación | act. 2013-04-25 | 1632 palabras
+https://www.facet.unt.edu.ar/agrimensura/26-laboratorio-de-computacion-ii/                            # Laboratorio de Computación II | act. 2013-04-25 | 475 palabras
+https://www.facet.unt.edu.ar/agrimensura/24-cartografia-asistida-por-computadora/                     # Cartografía Asistida por Computadora | act. 2013-04-25 | 924 palabras
+https://www.facet.unt.edu.ar/agrimensura/23-teoria-de-errores-y-compensasion/                         # Teoria de Errores y Compensasion | act. 2013-04-25 | 1003 palabras
+https://www.facet.unt.edu.ar/agrimensura/22-laboratorio-de-computacion-i/                             # Laboratorio de Computación I | act. 2013-04-25 | 1029 palabras
+https://www.facet.unt.edu.ar/agrimensura/21-ordenamiento-territorial/                                 # Ordenamiento Territorial | act. 2013-04-25 | 1040 palabras
+https://www.facet.unt.edu.ar/agrimensura/20-fundamentos-matematicos-para-geodesia/                    # Fundamentos Matemáticos para Geodesia | act. 2013-04-25 | 941 palabras
+https://www.facet.unt.edu.ar/agrimensura/19-hidraulica-para-agrimensores/                             # Hidraulica para Agrimensores | act. 2013-04-25 | 622 palabras
+https://www.facet.unt.edu.ar/agrimensura/18-topografia-iii/                                           # Topografía III | act. 2013-04-25 | 1074 palabras
+https://www.facet.unt.edu.ar/agrimensura/17-dibujo-topografico/                                       # Dibujo Cartografico | act. 2013-04-25 | 805 palabras
+https://www.facet.unt.edu.ar/agrimensura/16-topografia-ii/                                            # Topografía II | act. 2013-04-25 | 1005 palabras
+https://www.facet.unt.edu.ar/agrimensura/15-probabilidad-y-estadistica/                               # Probabilidad y EstadÍstica | act. 2014-08-21 | 1261 palabras
+https://www.facet.unt.edu.ar/agrimensura/14-calculo-iv/                                               # Cálculo IV | act. 2014-08-21 | 814 palabras
+https://www.facet.unt.edu.ar/agrimensura/13-dibujo-topografico/                                       # Dibujo Topografico | act. 2013-04-25 | 1010 palabras
+https://www.facet.unt.edu.ar/agrimensura/12-topografia-i/                                             # Topografía I | act. 2013-04-25 | 976 palabras
+https://www.facet.unt.edu.ar/agrimensura/11-fisica-iii/                                               # Física III | act. 2014-08-21 | 1342 palabras
+https://www.facet.unt.edu.ar/agrimensura/10-calculo-iii/                                              # Cálculo III | act. 2014-08-21 | 620 palabras
+https://www.facet.unt.edu.ar/agrimensura/09-fundamentos-de-quimica-general/                           # Fundamentos de Química General | act. 2014-08-21 | 892 palabras
+https://www.facet.unt.edu.ar/agrimensura/08-informatica/                                              # Informática | act. 2014-08-21 | 579 palabras
+https://www.facet.unt.edu.ar/agrimensura/07-fisica-ii/                                                # FÍsica II | act. 2014-08-21 | 1153 palabras
+https://www.facet.unt.edu.ar/agrimensura/06-algebra-ii/                                               # Elementos de Álgebra Lineal | act. 2014-08-21 | 1008 palabras
+https://www.facet.unt.edu.ar/agrimensura/05-calculo-ii/                                               # Cálculo II | act. 2014-08-21 | 822 palabras
+https://www.facet.unt.edu.ar/agrimensura/04-sistemas-de-representacion/                               # Sistemas de Representación | act. 2014-08-21 | 1329 palabras
+https://www.facet.unt.edu.ar/agrimensura/03-fisica-i/                                                 # Física I | act. 2014-08-21 | 1173 palabras
+https://www.facet.unt.edu.ar/agrimensura/02-algebra-i/                                                # Álgebra y Geometría Analítica | act. 2014-08-21 | 848 palabras
+https://www.facet.unt.edu.ar/agrimensura/01-calculo-i/                                                # Cálculo I | act. 2014-08-21 | 873 palabras
+https://www.facet.unt.edu.ar/agrimensura/plantel-docente/                                             # Plantel Docente | act. 2016-11-20 | 48 palabras
+https://www.facet.unt.edu.ar/agrimensura/exigencias-adicionales/                                      # Exigencias Adicionales | act. 2014-08-21 | 267 palabras
+https://www.facet.unt.edu.ar/agrimensura/contenido-asignaturas/                                       # Contenido Básico de las Asignaturas | act. 2014-08-21 | 1860 palabras
+https://www.facet.unt.edu.ar/agrimensura/organizacion/                                                # Organización | act. 2012-11-21 | 112 palabras
+https://www.facet.unt.edu.ar/agrimensura/plan-de-estudios/                                            # Plan de Estudio | act. 2014-08-21 | 503 palabras
+https://www.facet.unt.edu.ar/agrimensura/autoridades/                                                 # Autoridades | act. 2026-08-06 | 809 palabras
+https://www.facet.unt.edu.ar/agrimensura/salida-laboral/                                              # Salida Laboral | act. 2021-04-06 | 405 palabras
+https://www.facet.unt.edu.ar/agrimensura/ingresantes/                                                 # Ingresantes | act. 2012-11-21 | 497 palabras
+https://www.facet.unt.edu.ar/agrimensura/asignaturas-por-area/                                        # Asignaturas por Área | act. 2014-08-21 | 520 palabras
+https://www.facet.unt.edu.ar/agrimensura/que-es-la-agrimensura/                                       # ¿Qué es la Agrimensura? | act. 2012-11-12 | 382 palabras
+https://www.facet.unt.edu.ar/agrimensura/pagina-ejemplo/                                              # Historia | act. 2012-10-19 | 96 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/contacto/                                             # Contacto | act. 2026-11-24 | 258 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/preguntas-frecuentes/                                 # Preguntas frecuentes | act. 2026-11-24 | 406 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/historia/                                             # Historia | act. 2026-11-24 | 309 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/documentacion/                                        # Resoluciones | act. 2026-11-24 | 248 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/egresados/                                            # Egresados | act. 2026-11-24 | 239 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/cegga/                                                # CEGGA | act. 2026-11-30 | 233 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/seg-student-chapter/                                  # SEG Student Chapter UNT | act. 2026-11-30 | 1193 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/logros-y-actividades/                                 # Logros y actividades | act. 2026-11-24 | 599 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/proyectos-de-investigacion/                           # Investigación y equipamiento | act. 2026-12-01 | 1468 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/comision-academica/                                   # Comisión Académica | act. 2026-11-24 | 393 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/equipo-docente/                                       # Equipo docente | act. 2026-11-24 | 1374 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/practicas-de-campo/                                   # Prácticas de campo | act. 2026-11-24 | 845 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/proyecto-final/                                       # Proyecto Final | act. 2026-12-01 | 741 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/pps/                                                  # Práctica Profesional Supervisada | act. 2026-11-24 | 340 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/recursos/                                             # Recursos para estudiantes | act. 2026-11-24 | 267 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/quiero-estudiar/                                      # Qué voy a estudiar | act. 2026-11-24 | 412 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/salida-laboral/                                       # Salida laboral | act. 2026-11-24 | 383 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/alcances-del-titulo/                                  # Alcances del título | act. 2026-11-24 | 666 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/perfil/                                               # Perfil profesional | act. 2026-11-24 | 338 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/programas-y-correlatividades/                         # Programas y correlatividades | act. 2026-11-24 | 212 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/plan-de-estudios/                                     # Plan de estudios | act. 2026-11-24 | 545 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/sobre-la-carrera/                                     # La Carrera | act. 2026-11-24 | 541 palabras
+https://www.facet.unt.edu.ar/geodesia-geofisica/                                                      # Inicio | act. 2026-11-24 | 768 palabras
+https://www.facet.unt.edu.ar/licinformatica/graduados/                                                # Graduados de Licenciatura en Informática | act. 2026-06-18 | 478 palabras
+https://www.facet.unt.edu.ar/licinformatica/tutoria-estudiantil-facet/                                # Tutoría Estudiantil FACET | act. 2021-07-30 | 95 palabras
+https://www.facet.unt.edu.ar/licinformatica/novedades/                                                # NOVEDADES | act. 2019-07-22 | 469 palabras
+https://www.facet.unt.edu.ar/licinformatica/documentacion/                                            # Documentación | act. 2024-06-01 | 96 palabras
+https://www.facet.unt.edu.ar/licinformatica/oferta-laboral/                                           # Oferta Laboral | act. 2018-05-31 | 60 palabras
+https://www.facet.unt.edu.ar/licinformatica/eventos/                                                  # Eventos | act. 2018-05-20 | 1064 palabras
+https://www.facet.unt.edu.ar/licinformatica/417-2/                                                    #  | act. 2018-05-18 | 1903 palabras
+https://www.facet.unt.edu.ar/licinformatica/actividades-2/                                            # Actividades | act. 2018-05-16 | 1071 palabras
+https://www.facet.unt.edu.ar/licinformatica/torneo-argentino-de-programacion-tap-2016/                # Torneo Argentino de Programación (TAP) 2016 | act. 2016-08-10 | 160 palabras
+https://www.facet.unt.edu.ar/licinformatica/357-2/                                                    # Seminario de Tesis 2015 | act. 2015-11-25 | 190 palabras
+https://www.facet.unt.edu.ar/licinformatica/mesa-panel-informativa-charlas-sobre-la-vida-profesional/ # Mesa Panel Informativa: “Charlas sobre la vida profesional” | act. 2015-11-03 | 60 palabras
+https://www.facet.unt.edu.ar/licinformatica/mesa-panel-informativa-la-universidad-en-vivo/            # Mesa Panel Informativa: “la Universidad en vivo” | act. 2015-11-03 | 52 palabras
+https://www.facet.unt.edu.ar/licinformatica/charlas-sobre-vida-profesional/                           # Charlas sobre Vida Profesional | act. 2015-10-26 | 122 palabras
+https://www.facet.unt.edu.ar/licinformatica/program-ar-2da-capacitacion/                              # Program.AR – 2da Capacitación | act. 2015-10-19 | 148 palabras
+https://www.facet.unt.edu.ar/licinformatica/program-ar-1ra-capacitacion/                              # Program.AR – 1ra Capacitación | act. 2015-10-19 | 171 palabras
+https://www.facet.unt.edu.ar/licinformatica/program-ar-5ta-capacitacion/                              # Program.AR – 5ta. Capacitación | act. 2015-10-19 | 23 palabras
+https://www.facet.unt.edu.ar/licinformatica/program-ar-4ta-capacitacion/                              # Program.AR – 4ta Capacitación | act. 2015-10-05 | 44 palabras
+https://www.facet.unt.edu.ar/licinformatica/program-ar/                                               # Program.AR | act. 2015-09-09 | 33 palabras
+https://www.facet.unt.edu.ar/licinformatica/cava-2015-vii-congreso-internacional-de-ambientes-virtuales-de-aprendizaje-adaptativos-y-accesibles/ # CAVA 2015 – VII Congreso Internacional de Ambientes Virtuales de Aprendizaje Adaptativos y Accesibles | act. 2015-09-08 | 414 palabras
+https://www.facet.unt.edu.ar/licinformatica/olimpiada-informatica-argentina-2015/                     # Olimpíada Informática Argentina 2015 – OIA | act. 2015-08-07 | 69 palabras
+https://www.facet.unt.edu.ar/licinformatica/actividades/                                              # Principales Actividades | act. 2016-08-10 | 156 palabras
+https://www.facet.unt.edu.ar/licinformatica/                                                          # Home | act. 2026-10-22 | 319 palabras
+https://www.facet.unt.edu.ar/licinformatica/actividades-profesionales-reservadas-a-los-titulos-licenciado-en-informatica/ # Actividades Profesionales Reservadas al Titulo Licenciado en Informática | act. 2014-06-12 | 388 palabras
+https://www.facet.unt.edu.ar/licinformatica/mision/                                                   # Misión | act. 2014-06-12 | 56 palabras
+https://www.facet.unt.edu.ar/licinformatica/vision/                                                   # Visión | act. 2014-06-12 | 139 palabras
+https://www.facet.unt.edu.ar/licinformatica/contacto/                                                 # Contacto | act. 2017-10-20 | 42 palabras
+https://www.facet.unt.edu.ar/licinformatica/reglamentacion-vigente/                                   # Reglamentación Vigente | act. 2020-02-28 | 49 palabras
+https://www.facet.unt.edu.ar/licinformatica/plan-de-estudio/                                          # Plan de Estudio | act. 2026-09-15 | 522 palabras
+https://www.facet.unt.edu.ar/licinformatica/perfil-del-egresado/                                      # Perfil del Egresado | act. 2014-06-12 | 119 palabras
+https://www.facet.unt.edu.ar/licinformatica/laboratorios/                                             # Laboratorios | act. 2024-06-02 | 65 palabras
+https://www.facet.unt.edu.ar/licinformatica/docentes/                                                 # Docentes | act. 2024-06-11 | 746 palabras
+https://www.facet.unt.edu.ar/licinformatica/autoridades/                                              # Autoridades 2026 – 2028 | act. 2026-08-03 | 101 palabras
+https://www.facet.unt.edu.ar/licfisica/investigacion/                                                 # Investigación | act. 2026-08-10 | 123 palabras
+https://www.facet.unt.edu.ar/licfisica/institucional/                                                 # Institucional | act. 2026-09-28 | 98 palabras
+https://www.facet.unt.edu.ar/licfisica/materias-optativas/                                            # Materias Optativas | act. 2026-09-14 | 138 palabras
+https://www.facet.unt.edu.ar/licfisica/reglamentos/                                                   # Reglamentos | act. 2021-03-16 | 20 palabras
+https://www.facet.unt.edu.ar/licfisica/tesis-de-licenciatura-rendidas-plan-2001/                      # Tesis Rendidas | act. 2026-09-14 | 667 palabras
+https://www.facet.unt.edu.ar/licfisica/contacto/                                                      # Contacto | act. 2026-08-10 | 28 palabras
+https://www.facet.unt.edu.ar/licfisica/enlaces-de-interes/                                            # Enlaces de Interés | act. 2026-08-10 | 24 palabras
+https://www.facet.unt.edu.ar/licfisica/programas-materias/                                            # Programas Materias | act. 2026-09-14 | 211 palabras
+https://www.facet.unt.edu.ar/licfisica/otra-informacion-relevante/                                    # Otra Información Relevante | act. 2021-03-16 | 519 palabras
+https://www.facet.unt.edu.ar/licfisica/contenidos-minimos/                                            # Contenidos Mínimos | act. 2020-08-16 | 2239 palabras
+https://www.facet.unt.edu.ar/licfisica/plan-de-estudios/                                              # Plan de Estudios | act. 2022-03-08 | 1011 palabras
+https://www.facet.unt.edu.ar/licfisica/info/                                                          # Información de la Carrera | act. 2020-08-16 | 748 palabras
+https://www.facet.unt.edu.ar/licfisica/                                                               # Home | act. 2019-11-11 | 153 palabras
+https://www.facet.unt.edu.ar/tecfisica/investigacion/                                                 # Investigación | act. 2026-08-10 | 123 palabras
+https://www.facet.unt.edu.ar/tecfisica/institucional/                                                 # Institucional | act. 2026-08-10 | 110 palabras
+https://www.facet.unt.edu.ar/tecfisica/contacto/                                                      # Contacto | act. 2026-08-10 | 28 palabras
+https://www.facet.unt.edu.ar/tecfisica/enlaces-de-interes/                                            # Enlaces de Interés | act. 2026-08-10 | 22 palabras
+https://www.facet.unt.edu.ar/tecfisica/programas-materias/                                            # Programas Materias | act. 2021-06-01 | 64 palabras
+https://www.facet.unt.edu.ar/tecfisica/otra-informacion-relevante/                                    # Otra Información Relevante | act. 2021-06-01 | 306 palabras
+https://www.facet.unt.edu.ar/tecfisica/contenidos-minimos/                                            # Contenidos Mínimos | act. 2021-11-15 | 571 palabras
+https://www.facet.unt.edu.ar/tecfisica/plan-de-estudios/                                              # Plan de Estudios | act. 2021-11-15 | 407 palabras
+https://www.facet.unt.edu.ar/tecfisica/                                                               # Inicio | act. 2021-11-15 | 70 palabras
+https://www.facet.unt.edu.ar/tecfisica/info/                                                          # Información de la Carrera | act. 2021-11-15 | 287 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/egresados/                                            # Egresados | act. 2025-12-09 | 92 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/pasantias-ymad/                                       # Pasantias YMAD | act. 2024-06-07 | 475 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/autoridades/                                          # Autoridades | act. 2026-08-04 | 67 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/reglamentos/                                          # Reglamentos | act. 2025-04-03 | 33 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/contenidos-minimos/                                   # Contenidos Mínimos | act. 2020-11-24 | 1391 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/plan-de-estudios/                                     # Carrera | act. 2025-02-24 | 1627 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/estructura-curricular/                                # Estructura curricular | act. 2025-04-03 | 244 palabras
+https://www.facet.unt.edu.ar/tecfisicaambiental/                                                      # Home | act. 2026-06-24 | 176 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/documentacion/                                  # Documentación | act. 2020-02-27 | 22 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/semana-del-programador/                         # Semana del Programador | act. 2017-09-05 | 94 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/tutoria-estudiantil-facet/                      # Tutoría Estudiantil FACET | act. 2021-07-30 | 95 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/ingreso-2017/                                   # Ingreso 2017 | act. 2016-11-21 | 448 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/                                                # Home | act. 2023-05-13 | 272 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/laboratorios/                                   # Laboratorios | act. 2024-06-02 | 65 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/historia-de-la-carrera/                         # Historia | act. 2014-06-18 | 155 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/docentes/                                       # Docentes | act. 2024-05-09 | 556 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/plan-de-estudios/                               # Plan de Estudio | act. 2019-05-24 | 523 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/contacto/                                       # Contacto | act. 2017-10-20 | 41 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/perfil-del-egresado/                            # Perfil del Egresado | act. 2014-06-18 | 61 palabras
+https://www.facet.unt.edu.ar/programadoruniversitario/autoridades/                                    # Autoridades 2026 – 2028 | act. 2026-08-03 | 107 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/mg-ing-alberto-cabello/                                # Mg. Ing. Alberto Cabello | act. 2023-05-23 | 797 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/plan-de-estudio/                                       # Plan de Estudio | act. 2023-05-11 | 388 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/autoridades/                                           # Autoridades | act. 2022-11-15 | 44 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-jose-barraza/                                       # Dr. José Barraza | act. 2022-05-04 | 649 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/mg-javier-enrique-santillan/                           # Mg. Javier Enrique Santillán | act. 2022-04-25 | 308 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-eduardo-r-manzano/                                  # Dr. Eduardo R. Manzano | act. 2022-05-05 | 984 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/mg-mario-roberto-raitelli/                             # Mg. Mario Roberto Raitelli | act. 2022-04-20 | 233 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/sophia-heredia/                                        # Sophia Heredia | act. 2022-04-19 | 403 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/maria-del-milagro-rouges-forcada/                      # María del Milagro Rougès Forcada | act. 2022-04-08 | 90 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-liliana-natalia-bazan/                             # Dra. Liliana Natalia Bazán | act. 2022-04-07 | 211 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-luis-issolio/                                       # Dr. Luis Issolio | act. 2022-05-05 | 866 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-graciela-lucia-del-carmen-tonello/                 # Dra. Graciela Lucía del Carmen Tonello | act. 2022-04-05 | 350 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-maria-victoria-longhini/                           # Dra. María Victoria Longhini | act. 2022-04-05 | 277 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/tec-marcelo-de-nobrega/                                # Tec. Marcelo De Nóbrega | act. 2022-03-28 | 61 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-beatriz-odonell/                                    # Dra. Beatriz Odonell | act. 2022-04-05 | 146 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-raul-fernando-ajmat/                                # Dr. Raul Fernando Ajmat | act. 2022-04-05 | 851 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/sergio-ricardo-gor/                                    # Mg. Sergio Ricardo Gor | act. 2022-03-23 | 231 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/lic-luis-fernando-calderari/                           # Lic. Luis Fernando Calderari | act. 2022-03-30 | 76 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/noelia-gabriela-alcalde/                               # Noelia Gabriela Alcalde | act. 2022-03-22 | 260 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-natalia-valladares/                                # Dra. Natalia Valladares | act. 2022-03-22 | 53 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-maria-leonor-sandoval-salinas/                     # Dra. María Leonor Sandoval Salinas | act. 2022-04-05 | 544 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dr-andres-martin/                                      # Dr. Andrés Martín | act. 2022-04-05 | 294 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/dra-barbara-silva/                                     # Dra. Barbara Silva | act. 2022-04-25 | 297 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/perfil-oscar-preciado/                                 # Dr. Oscar Preciado | act. 2022-04-05 | 359 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/perfil-pablo-barrionuevo/                              # Dr. Pablo Barrionuevo | act. 2022-05-05 | 782 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/cursos-obligatorios-doctorado/                         # Cursos Obligatorios para el Doctorado | act. 2021-04-24 | 145 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/tesis-doctorales/                                      # Tesis Doctorales | act. 2021-04-24 | 205 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/libro-eficiencia-en-la-iluminacion-de-espacios-urbanos/ # Libro: Eficiencia en la Iluminación de espacios urbanos | act. 2018-09-04 | 266 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/sistemas-de-energia/                                   # Sistemas de energía. Programa PIUNT 26/E643 | act. 2018-07-27 | 172 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/muvifa-2018/                                           # MUVIFA 2018 – Museo Virtual de la Facultad de Artes | act. 2018-05-03 | 325 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/museo-de-la-luz-tucuman-argentina/                     # Museo de la Luz | act. 2021-04-24 | 176 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/invision-t/                                            # Segundo taller latinoamericano sobre ciencias de la visión “inVision-T” | act. 2019-11-13 | 176 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/historia-de-nuestro-departamento/                      # Historia de nuestro Departamento | act. 2016-09-07 | 679 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/imagenes-de-satelite/                                  # Procesamiento de Imágenes de Satélite | act. 2016-03-11 | 72 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/d-tec/                                                 # Desarrollo y escalamiento de prototipos | act. 2016-03-11 | 111 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/efectos-no-visuales/                                   # Efectos no visuales de la iluminación | act. 2016-03-11 | 172 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/vision-basica-y-aplicada/                              # Visión básica y aplicada | act. 2016-02-26 | 339 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/adm-maestria-y-doctorado/                              # INSCRIPCIÓN A LA MAESTRÍA Y AL DOCTORADO | act. 2021-04-24 | 333 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/programa-esp-mavile/                                   # Programa de Especialización MAVILE 2022 | act. 2021-11-16 | 339 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/doctorado-mavile/                                      # Doctorado en Ciencias y Tecnologías de la Luz | act. 2022-08-01 | 131 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/maestria-en-luminotecnia/                              # Maestría en Luminotecnia | act. 2017-05-12 | 427 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/mavile/                                                # Especialización MAVILE | act. 2022-05-13 | 217 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/perfil-del-egresado/                                   # Perfil del Egresado | act. 2023-05-11 | 239 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/disenador-de-iluminacion/                              # Objetivo | act. 2023-05-11 | 114 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/contactanos/                                           # Contáctanos | act. 2022-03-30 | 82 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/docentes/                                              # Docentes | act. 2023-05-23 | 445 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/servicios/                                             # Servicios | act. 2018-05-16 | 552 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/proyectos-de-investigacion/                            # Proyectos de Investigación | act. 2018-07-27 | 45 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/investigacion/                                         # Investigación | act. 2021-04-24 | 472 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/oferta-academica/                                      # Oferta Académica | act. 2022-08-01 | 161 palabras
+https://www.facet.unt.edu.ar/disenoiluminacion/                                                       # Home | act. 2022-11-14 | 274 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/docentes-por-orden-alfabetico/                     # Docentes por orden alfabético | act. 2023-05-23 | 32 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/bono/                                              # Bono | act. 2023-03-09 | 159 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/novedades/                                         # Novedades | act. 2021-06-10 | 403 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/ingreso/                                           # Ingreso | act. 2020-08-18 | 567 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/laboratorios/                                      # Laboratorios | act. 2024-06-01 | 51 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/autoridades/                                       # Autoridades 2026 – 2028 | act. 2026-08-03 | 98 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/campo-laboral/                                     # Campo Laboral | act. 2020-08-01 | 293 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/actividades-reservadas/                            # Actividades Profesionales Reservadas al Título de Ingeniero en Informática | act. 2020-08-01 | 131 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/plan-de-estudios/                                  # Plan de Estudios Ingeniería en Informática | act. 2020-08-02 | 912 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/                                                   # Home | act. 2026-10-26 | 429 palabras
+https://www.facet.unt.edu.ar/ingenieriainformatica/sample-page/                                       # Sample Page | act. 2014-08-27 | 161 palabras
+https://www.facet.unt.edu.ar/tecnicatura-azucarera/contacto/                                          # Contacto | act. 2023-10-17 | 47 palabras
+https://www.facet.unt.edu.ar/tecnicatura-azucarera/perfil-profesional/                                # Perfil profesional | act. 2021-11-26 | 64 palabras
+https://www.facet.unt.edu.ar/tecnicatura-azucarera/incumbencias-profesionales/                        # Incumbencias Profesionales | act. 2021-11-26 | 77 palabras
+https://www.facet.unt.edu.ar/tecnicatura-azucarera/                                                   # Página de inicio | act. 2023-11-18 | 36 palabras
+https://www.facet.unt.edu.ar/tecnicatura-azucarera/autoridades-autoridades-director-de-la-carrera-de-ingenieria-azucarera-ing-hugo-fabio-montilla-director-suplente-ing-luis-manuel-robledo-jefe-administrativo-de-secretaria-lic-juan-carlos-lopez/ # Autoridades | act. 2026-10-14 | 52 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/ciclos-de-seminarios-anteriores/                  # Ciclos de seminarios anteriores | act. 2025-05-13 | 128 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/seminarios-2025/                                  # Seminarios 2025 | act. 2025-04-15 | 371 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/ciclo-de-seminarios-para-alumnos/                 # Ciclo de Seminarios para Alumnos | act. 2025-04-15 | 151 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/plan-de-estudios/                                 # Plan de estudios | act. 2026-03-26 | 141 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/reglamentos/                                      # Reglamentos | act. 2026-03-26 | 20 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/asignaturas-optativas/                            # Asignaturas Optativas | act. 2023-05-19 | 128 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/programas-de-las-asignaturas/                     # Programas de las asignaturas | act. 2024-06-05 | 241 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/exposicion-de-trabajos-de-seminario/              # Exposición de Trabajos de Seminario | act. 2023-04-23 | 47 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/autoridades/                                      # Autoridades | act. 2026-09-04 | 149 palabras
+https://www.facet.unt.edu.ar/licenciaturamatematica/                                                  # Inicio | act. 2024-06-11 | 93 palabras
+# https://www.facet.unt.edu.ar/celefe/contacto-rrss/                                                    # Contacto / RRSS | act. 2026-06-16 | 26 palabras
+# https://www.facet.unt.edu.ar/celefe/                                                                  # Inicio | act. 2025-08-29 | 222 palabras
+# https://www.facet.unt.edu.ar/celefe/sample-page/                                                      # Sample Page | act. 2014-08-27 | 161 palabras
+# https://www.facet.unt.edu.ar/cyt/inicio/dialogos-sobre-el-agua/                                       # Dialogos Sobre el Agua | act. 2025-07-24 | 201 palabras
+# https://www.facet.unt.edu.ar/cyt/inicio/conferencias-ted/                                             # Conferencias TED | act. 2025-07-02 | 148 palabras
+# https://www.facet.unt.edu.ar/cyt/                                                                     # Inicio | act. 2026-10-09 | 1499 palabras
+# https://www.facet.unt.edu.ar/cyt/prinuar-programa-para-la-investigacion-universitaria-argentina/      # Convocatoria PRINUAR – Programa para la Investigación Universitaria Argentina | act. 2025-03-20 | 137 palabras
+# https://www.facet.unt.edu.ar/cyt/documentacion/                                                       # Documentación | act. 2023-12-12 | 80 palabras
+# https://www.facet.unt.edu.ar/cyt/areas-de-id/                                                         # Áreas de I+D | act. 2022-08-25 | 64 palabras
+# https://www.facet.unt.edu.ar/cyt/institucional/                                                       # Institucional | act. 2026-10-09 | 57 palabras
+# https://www.facet.unt.edu.ar/cyt/mision/                                                              # Misión | act. 2025-03-20 | 78 palabras
+# https://www.facet.unt.edu.ar/posgrado/segundo-encuentro-de-alumnos-de-posgrado-de-la-facet-2026/      # Segundo Encuentro de Alumnos de Posgrado de la FACET 2026 | act. 2026-04-28 | 81 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-electronica/                                        # Maestría en Electrónica | act. 2024-11-21 | 235 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-ingenieria-geotecnica/                              # Maestría en Ingeniería Geotécnica | act. 2023-12-15 | 1009 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-tecnologias-para-la-comunicacion/                   # Maestría en Tecnologías para la Comunicación | act. 2021-04-21 | 439 palabras
+# https://www.facet.unt.edu.ar/posgrado/actividades/                                                    # Actividades | act. 2026-07-28 | 290 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-gestion-de-la-tecnologia-y-la-innovacion/           # Maestría en Gestión de la Tecnología y la Innovación | act. 2024-02-17 | 539 palabras
+# https://www.facet.unt.edu.ar/posgrado/documentos/                                                     # Documentos | act. 2026-10-01 | 568 palabras
+# https://www.facet.unt.edu.ar/posgrado/especializacion-en-gestion-industrial/                          # Especialización en Gestión Industrial | act. 2023-02-15 | 521 palabras
+# https://www.facet.unt.edu.ar/posgrado/esp-en-medio-ambiente-visual-e-iluminacion-eficiente/           # Esp. en Medio Ambiente Visual e Iluminación  Eficiente | act. 2023-12-15 | 480 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-proyectos-de-ingenieria/                            # Maestría en  Proyectos de Ingeniería | act. 2022-11-22 | 435 palabras
+# https://www.facet.unt.edu.ar/posgrado/autoridades/                                                    # Autoridades | act. 2026-07-28 | 178 palabras
+# https://www.facet.unt.edu.ar/posgrado/especializacion-en-integracion-de-tecnologias-informaticas/     # Especialización en Integración de Tecnologías Informáticas | act. 2023-12-15 | 516 palabras
+# https://www.facet.unt.edu.ar/posgrado/contacto/                                                       # Contacto | act. 2026-10-22 | 84 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-matematica/                                         # Maestría en Matemática | act. 2023-12-15 | 681 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-metodos-numericos-y-computacionales-en-ingenieria/  # Maestría en Métodos Numéricos y Computacionales en Ingeniería | act. 2024-11-21 | 1131 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-luminotecnia/                                       # Maestría en Luminotecnia | act. 2023-12-15 | 698 palabras
+# https://www.facet.unt.edu.ar/posgrado/maestria-en-ingenieria-estructural/                             # Maestría en Ingeniería Estructural | act. 2023-12-15 | 901 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ingenieria-industrial/                             # Doctorado en Ingeniería Industrial | act. 2023-12-15 | 1620 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ciencia-y-tecnologia-de-alimentos/                 # Doctorado en Ciencia y Tecnología de Alimentos | act. 2025-09-09 | 1312 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ciencias-biologicas/                               # Doctorado en Ciencias Biológicas | act. 2023-12-15 | 948 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ciencias-exactas-e-ingenieria/                     # Doctorado en Ciencias Exactas e Ingeniería | act. 2026-11-11 | 4768 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ciencias-y-tecnologias-de-la-luz/                  # Doctorado en Ciencias y Tecnologías de la Luz | act. 2023-11-14 | 772 palabras
+# https://www.facet.unt.edu.ar/posgrado/doctorado-en-ingenieria/                                        # Doctorado en Ingeniería | act. 2023-10-11 | 768 palabras
+# https://www.facet.unt.edu.ar/posgrado/novedades/                                                      # Novedades | act. 2017-10-29 | 677 palabras
+# https://www.facet.unt.edu.ar/posgrado/                                                                # Home | act. 2026-07-28 | 581 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-47/                                               # Revista cet 47 | act. 2025-11-08 | 237 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-46/                                               # Revista cet 46 | act. 2025-07-02 | 283 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-45/                                               # Revista cet 45 | act. 2024-12-10 | 82 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-44/                                               # Revista cet 44 | act. 2024-02-24 | 271 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-43/                                               # Revista cet 43 | act. 2024-09-12 | 244 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-29/                                               # Revista cet 29 | act. 2023-04-12 | 323 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-30/                                               # Revista cet 30 | act. 2023-04-05 | 339 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-31/                                               # Revista cet 31 | act. 2023-04-12 | 305 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-32/                                               # Revista cet 32 | act. 2023-04-05 | 388 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-33/                                               # Revista cet 33 | act. 2023-04-05 | 333 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-34/                                               # Revista cet 34 | act. 2023-03-28 | 309 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-42/                                               # Revista cet 42 | act. 2023-02-14 | 237 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-41/                                               # Revista cet 41 | act. 2022-10-20 | 222 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-40/                                               # Revista cet 40 | act. 2023-03-31 | 261 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-39/                                               # Revista cet 39 | act. 2023-03-31 | 204 palabras
+# https://www.facet.unt.edu.ar/revistacet/homenaje-a-leonor-colombo-de-cudmani/                         # Homenaje a Leonor Colombo de Cudmani | act. 2018-07-23 | 1503 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-38/                                               # Revista cet 38 | act. 2023-04-04 | 392 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-35/                                               # Revista cet 35 | act. 2023-03-30 | 121 palabras
+# https://www.facet.unt.edu.ar/revistacet/revista-cet-37/                                               # Revista cet 37 | act. 2023-03-31 | 359 palabras
+# https://www.facet.unt.edu.ar/revistacet/investigacion-y-desarrollo/                                   # Investigación y Desarrollo | act. 2020-08-04 | 21 palabras
+# https://www.facet.unt.edu.ar/revistacet/instrucciones-para-autores/                                   # Instrucciones para Publicar en la Revista CET | act. 2025-10-07 | 716 palabras
+# https://www.facet.unt.edu.ar/revistacet/informacion-para-autores/                                     # Información para Autores | act. 2023-03-22 | 414 palabras
+# https://www.facet.unt.edu.ar/revistacet/staff/                                                        # PERSONAL | act. 2023-02-28 | 133 palabras
+# https://www.facet.unt.edu.ar/revistacet/                                                              # Home | act. 2025-07-02 | 255 palabras
+# https://www.facet.unt.edu.ar/revistacet/sample-page/                                                  # Sample Page | act. 2014-08-27 | 161 palabras
+# https://www.facet.unt.edu.ar/revistacet/cet36/                                                        # Revista cet 36 | act. 2023-03-30 | 358 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/galeria-de-fotos/                                             # Galería de Fotos | act. 2026-01-15 | 173 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/contacto/                                                     # Contacto | act. 2022-06-24 | 22 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/red-de-instituciones-y-organizaciones/                        # Red de Instituciones y Organizaciones | act. 2022-06-16 | 319 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/laboratorio/                                                  # Laboratorio | act. 2024-03-13 | 60 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/talleres/                                                     # Talleres | act. 2026-01-16 | 137 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/proyecto/                                                     # Proyecto | act. 2024-03-13 | 249 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/                                                              # Home | act. 2023-02-06 | 92 palabras
+# https://www.facet.unt.edu.ar/tiitucuman/sample-page/                                                  # Sample Page | act. 2014-08-27 | 161 palabras
+https://www.facet.unt.edu.ar/ingreso/guia-para-estudiantes-extranjeros/                               # Guía para Estudiantes Extranjeros | act. 2025-08-14 | 700 palabras
+https://www.facet.unt.edu.ar/ingreso/contacto/                                                        # Contacto | act. 2025-08-14 | 80 palabras
+https://www.facet.unt.edu.ar/ingreso/preguntas-frecuentes/                                            # Preguntas Frecuentes | act. 2026-08-24 | 600 palabras
+https://www.facet.unt.edu.ar/ingreso/instancias/                                                      # Instancias | act. 2026-11-11 | 490 palabras
+https://www.facet.unt.edu.ar/ingreso/                                                                 # Página de Inicio | act. 2026-12-01 | 658 palabras

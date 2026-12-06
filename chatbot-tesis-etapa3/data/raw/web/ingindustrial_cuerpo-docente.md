@@ -1,0 +1,73 @@
+# CUERPO DOCENTE
+Fuente: https://www.facet.unt.edu.ar/ingindustrial/cuerpo-docente/
+Ultima modificacion en la web: 12/11/2026
+
+- # | APELLIDO Y NOMBRE | CARGO | ACTIVIDAD CURRICULAR | CORREO ELECTRÓNICO
+- 1 | Agüero, Carlos Gustavo | Profesor Titular | Mecánica y Mecanismos | gaguero@herrera.unt.edu.ar
+- 2 | Albarracín, Patricia María | Profesor Adjunto | Química Orgánica | palbarracin@herrera.unt.edu.ar
+- 3 | Almenar, Martín | JTP | Estabilidad y Resistencia de Materiales | malmenar@herrera.unt.edu.ar
+- 4 | Álvarez, Pablo Sebastián | JTP | Fenómenos de Transferencia | palvarez@herrera.unt.edu.ar
+- 5 | Alves, Nancy | Profesor Titular | Organización Industrial | nalves@herrera.unt.edu.ar
+- 6 | Apud, María Berónica | Profesor Adjunto | Introducción a la Ingeniería Industrial – Gestión de la Calidad | mbapud@herrera.unt.edu.ar
+- 7 | Araujo, Paula Zulema | Profesor Asociado | Procesos Industriales | paraujo@herrera.unt.edu.ar
+- 8 | Barbera, Ricardo Julián | Profesor Adjunto | Electrotecnia e Instalaciones Eléctricas | rbarbera@herrera.unt.edu.ar
+- 9 | Belló, Berta Elí | Profesor Asociado | Formulación y Evaluación de Proyectos | ebello@herrera.unt.edu.ar
+- 10 | Blanca, Alberto Daniel | Profesor Asociado | Optimización de Sistemas de Gestión | adblanca@herrera.unt.edu.ar
+- 11 | Bravo, Álvaro Javier | Profesor Asociado | Fenómenos de Transferencia | abravo@herrera.unt.edu.ar
+- 12 | Brizuela, Horacio Guillermo | Profesor Asociado | Ciencia de los Materiales | hbrizuela@herrera.unt.edu.ar
+- 13 | Bustos, Jorge E. M. | Profesor Titular | Termodinámica y Máquinas Térmicas | jebustos@herrera.unt.edu.ar
+- 14 | Campero, Eliana Vanesa | JTP | Higiene y Seguridad Laboral – Ingeniería Ambiental | vcampero@herrera.unt.edu.ar
+- 15 | Campos, Aldo Leopoldo | Profesor Asociado | Electrotecnia e Instalaciones Eléctricas | alcampos@herrera.unt.edu.ar
+- 16 | Cesano, Dante Mario | Profesor Adjunto | Estabilidad y Resistencia de Materiales | dmcesano@herrera.unt.edu.ar
+- 17 | Cesca, Mario Rodolfo | Profesor Titular | Automatización y Control de Procesos | mcesca@herrera.unt.edu.ar
+- 18 | Chico, Luciano | ADG | Investigación Operativa | Ichico@herrera.unt.edu.ar
+- 19 | Chico, Victorio Sebastián | Profesor Asociado | Instalaciones Industriales | Ichico@herrera.unt.edu.ar
+- 20 | Comedi, David Mario | Profesor Titular | Ciencia de los Materiales | dcomedi@herrera.unt.edu.ar
+- 21 | Contino, Sergio | JTP | Estabilidad y Resistencia de Materiales | srcontino@herrera.unt.edu.ar
+- 22 | Corral, Lucrecia | JTP | Química Orgánica | lcorral@herrera.unt.edu.ar
+- 23 | Cuezzo, Ana María | Profesor Adjunto | Procesos Industriales | acuezzo@herrera.unt.edu.ar
+- 24 | Daziano, María Alejandra | JTP | Optimización de Sistemas de Gestión | madaziano@herrera.unt.edu.ar
+- 25 | Ferrari, Ricardo René | Profesor Titular | Higiene y Seguridad Laboral – Ingeniería Ambiental | rferrari@herrera.unt.edu.ar
+- 26 | Franck Colombres, Federico J. | Profesor Titular | Termodinámica y Máquinas Térmicas | ffranck@herrera.unt.edu.ar
+- 27 | Gomez, Rodolfo Miguel | JTP | Instalaciones Industriales | rmgomez@herrera.unt.edu.ar
+- 28 | González, Alejandro D. | JTP | Termodinámica y Máquinas Térmicas | adgonzalez@herrera.unt.edu.ar
+- 29 | González, Mariela | Profesor Asociado | Química Orgánica | magonzalez@herrera.unt.edu.ar
+- 30 | Grande, Carlos Martín | ADG | Electrotecnia e Instalaciones Eléctricas | cmgrande@herrera.unt.edu.ar
+- 31 | Heluane, Humberto | Profesor Titular | Investigación Operativa | hheluane@herrera.unt.edu.ar
+- 32 | Heredia Puig, Rodrigo | JTP | Organización de Empresas I – Organización de Empresas II | rheredia@herrera.unt.edu.ar
+- 33 | Hernández, Nicolás | JTP | Electrotecnia e Instalaciones Eléctricas | nhernandez@herrera.unt.edu.ar
+- 34 | Ingaramo, Alejandra Patricia | Profesor Asociado | Automatización y Control de Procesos | aingaramo@herrera.unt.edu.ar
+- 35 | Ivan, Carlos Andrés | Profesor Adjunto | Electrónica Industrial | civan@herrera.unt.edu.ar
+- 36 | Jeger, Pablo Mauricio | JTP | Automatización y Control de Procesos – Investigación Operativa | pjeger@herrera.unt.edu.ar
+- 37 | Lencina, M. Fernanda | JTP | Química Orgánica | mflencina@herrera.unt.edu.ar
+- 38 | Madariaga, Gerardo | Profesor Adjunto | Estabilidad y Resistencia de Materiales | gmadariaga@herrera.unt.edu.ar
+- 39 | Manfredi, Adriana Paola | JTP | Procesos Industriales | pmanfredi@herrera.unt.edu.ar
+- 40 | Marchese, Juan Alberto | JTP | Tecnologías y Procesos de Producción | jmarchese@herrera.unt.edu.ar
+- 41 | Martel, José Eduardo | Profesor Asociado | Estabilidad y Resistencia de Materiales | emartel@herrera.unt.edu.ar
+- 42 | Martínez Hynes, Lautaro | ADG | Fenómenos de Transferencia | Imartinezh@herrera.unt.edu.ar
+- 43 | Medina, Norma Eliana Soledad | JTP | Higiene y Seguridad Laboral – Ingeniería Ambiental | nesmedina@herrera.unt.edu.ar
+- 44 | Migliavacca, Julieta | Profesor Adjunto | Organización Industrial | jmigliavacca@herrera.unt.edu.ar
+- 45 | Mistretta, Marina Gabriela | JTP | Fenómenos de Transferencia – Operaciones Industriales | mgmistretta@herrera.unt.edu.ar
+- 46 | Molina Apud, Benjamin Miguel | JTP | Organización Industrial | bmolina@herrera.unt.edu.ar
+- 47 | Nanni, Eugenio | Profesor Adjunto | Electrónica Industrial | enanni@herrera.unt.edu.ar
+- 48 | Nieva, Nicolás | Profesor Adjunto | Ciencia de los Materiales | nnieva@herrera.unt.edu.ar
+- 49 | Nougués, Jorge Pablo | Profesor Asociado | Formulación y Evaluación de Proyectos | jpnougues@herrera.unt.edu.ar
+- 50 | Ovejero, Corina | ADG | Operaciones Industriales | cmovejero@herrera.unt.edu.ar
+- 51 | Pastorino, Luis Esteban | ADG | Termodinámica y Máquinas Térmicas | lepastorino@herrera.unt.edu.ar
+- 52 | Petrino, Pablo Esteban | JTP | Mecánica y Mecanismos | pepetrino@herrera.unt.edu.ar
+- 53 | Pinto, Daniel Nicolás | JTP | Formulación y Evaluación de Proyectos | dnpinto@herrera.unt.edu.ar
+- 54 | Rodríguez Rey, Julio Cesar | Profesor Asociado | Organización de Empresas I – Organización de Empresas II | jrodriguezrey@herrera.unt.edu.ar
+- 55 | Rotger, Jaime Daniel | Profesor Titular | Tecnologías y Procesos de Producción | jrotger@herrera.unt.edu.ar
+- 56 | Sánchez Loria, Carlos María | Profesor Adjunto / JTP | Optimización de Sistemas de Gestión (Profesor Adjunto) – Gestión de la Calidad (JTP) – Introducción a la Ingeniería Industrial (JTP) | cmsanchezloria@herrera.unt.edu.ar
+- 57 | Sánchez, María Laura | ADG | Introducción a la Ingeniería Industrial – Gestión de la Calidad | mlsanchez@herrera.unt.edu.ar
+- 58 | Saracho Bottero, Amalia Carolina | Profesor Asociado | Operaciones Industriales | asaracho@herrera.unt.edu.ar
+- 59 | Soraire, Leandro | ADG | Organización de Empresas I – Organización de Empresas II | Isoraire@herrera.unt.edu.ar
+- 60 | Sosa, Pablo Sebastián | JTP | Instalaciones Industriales – Termodinámica y Máquinas Térmicas | psosa@herrera.unt.edu.ar
+- 61 | Teodovich S., Lorgio J. | Profesor Adjunto | Sistemas Informáticos Industriales | lteodovich@herrera.unt.edu.ar
+- 62 | Tereschuk, María Laura | Profesor Asociado | Química Orgánica | mtereschuk@herrera.unt.edu.ar
+- 63 | Tolay, Martín Maximiliano | JTP | Química Orgánica | mtolay@herrera.unt.edu.ar
+- 64 | Torres, Carlos Esteban | JTP | Termodinámica y Máquinas Térmicas | cetorres@herrera.unt.edu.ar
+- 65 | Únzaga, Teresa del Valle | Profesor Asociado | Procesos Industriales | tunzaga@herrera.unt.edu.ar
+- 66 | Valdez, Miguel Aníbal | Profesor Adjunto | Sistemas Informáticos Industriales | mavaldez@herrera.unt.edu.ar
+- 67 | Vera van Gelderen, Eduardo | Profesor Adjunto | Automatización y Control de Procesos | everavangelderen@herrera.unt.edu.ar
+- 68 | Villalba, Diego Daniel | JTP | Instalaciones Industriales – Mecánica y Mecanismos | dvillalba@herrera.unt.edu.ar

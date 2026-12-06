@@ -1,0 +1,275 @@
+# Asignaturas y docentes
+Fuente: https://www.facet.unt.edu.ar/cic/asignaturas/
+Ultima modificacion en la web: 25/10/2026
+
+- AÑO | MÓDULO | ASIGNATURA | PROGRAMA | WEB | HS SEM. | DOCENTES
+- 1º | I | CÁLCULO I | 6 | (TIT) Lic. ROIG DE NEME, María Eugenia
+- (ASOC) CATANIA, Diego
+- (ADJ) COPA OCAMPO, Marina
+- (ADJ) JIMÉNEZ, Lina Gabriela
+- (ADJ) MARTIN, Mariela Rosa
+- (ADJ) NUÑO, Fernanda
+- (JTP) GRAMAJO, María Emilse
+- (JTP) URUEÑA, Lourdes Analía
+- (ADG) BORDON, J. Mauricio
+- (ADG) DIP, Florencia Anabel
+- (ADG) MONTEROS, N. Analía
+- (ADG) RIVERO, Carlos Patricio
+- (ADG) GARAY, Santiago Andrés
+- —————————–
+- ALGEBRA Y GEOMETRÍA ANALÍTICA | 6 | (TIT) LARRAN, Cecilia
+- (TIT) FERNÁNDEZ, Estela
+- (ADJ) BARON, Patricia Verónica
+- (ADJ) PLAZA, Lilian Nadia
+- (JTP) CRUZ, Rosana
+- (JTP) FIGUEROA, Rita Gisell
+- (JTP) DANUN, Fredy Armando
+- (ADG) OLAS, Luis Facundo
+- (ADG) PAZ, Ana Sofía
+- ———————————-
+- FÍSICA I | 6 | (TIT) Dr. MANSILLA, Gustavo A.
+- (ASOC) GÓMEZ LÓPEZ, Azucena
+- (ADJ) Mag. POLITTI, Julio C.
+- (ADJ) CLARÁ, René
+- (ADJ) LAZARTE, Segundo
+- (JTP) TANNURÉ, Gastón
+- (JTP) SAAVEDRA, Zenón
+- (JTP) FLORES, Ivaldi
+- (JTP) NUÑO, Fernando
+- (JTP) VILLAGRA, Gonzalo
+- (ADG) JEREZ FANCIOTTI, Cecilia
+- (ADG) BELMONTE, Fernando L.
+- (ADG) ABACA, Facundo
+- ————————————
+- LABORATORIO DE FÍSICA I | (TIT) GÓMEZ MARIGLIANO, Ana
+- (TIT) VILLAFUERTE, Manuel
+- (ASOC) MEDINA, César
+- (ASOC) FIGUEROA, Carlos
+- (ASOC) CORREGIDOR, Diego
+- (ADJ) FERREYRA, Martín
+- (ADJ) BRIZUELA, Horacio
+- (ADJ) CAMPOS, Viviana
+- (JTP) MEDINA, Franco
+- (JTP) CABALÍN, Analía
+- (JTP) BRIDOUX, Germán
+- (JTP) MARIN, Oscar
+- (ADG) LEDESMA, Venecia
+- (ADG) GUERRERO, Tomás
+- (ADG) JEREZ FANCIOTTI, Cecilia
+- (ADG) CALDERARI, Luis F.
+- ———————————–
+- SISTEMAS DE REPRESENTACIÓN | 5 | (ASOC) Ing. LOPEZ, Enrique Guillermo
+- (ADJ) Ing. RIVERO, Valeria Irina
+- (ADJ) Ing. LEZANA, Ariel José Roberto
+- (JTP) Ing. DONAIRE BURGOS, Martín Jorge
+- (ADG) Ing. CINQUEMANI, Carla
+- (ADG) Ing. GEREZ ALBORNOZ, Marcos
+- (ADG) Ing. AGUIRRE ZELAYA, Jorge Benjamín
+- (ADG) Ing. PÁEZ, Diego Ignacio
+- (ADG) Ing. GUTIÉRREZ, Jorge Osvaldo
+- ————————————
+- II | CÁLCULO II | 5 | ÍDEM CÁLCULO I
+- ———————————–
+- ELEMENTOS DEL ÁLGEBRA LINEAL | 5 | ÍDEM ÁLGEBRA Y GEOMETRÍA ANALÍTICA
+- ———————————–
+- FÍSICA II | 6 | ÍDEM FÍSICA I
+- ———————————–
+- LABORATORIO DE FÍSICA II | ÍDEM LABORATORIO DE FÍSICA I
+- ————————————
+- INFORMÁTICA | 4 | (ADJ) Ing. PEDROSA, Fabián Enrique
+- (JTP) Ing. GRITTI MONTESINOS, Germán
+- (ADG) Ing. TOLEDO, Mario
+- (ADG) Esp. CAMPOS, Luis Mariano
+- ———————————-
+- FUNDAMENTOS DE QUÍMICA GENERAL | 5 | (ASOC) Dra. CHAILE, Adriana
+- (ASOC) CASES, Alicia Marta
+- (ASOC) ROBLES, Norma Lis
+- (ADJ) Farm. ALBORNOZ, Claudia
+- (ADJ) ÁVILA, Adolfo María
+- (ADJ) Mg. PERALTA, Florencia
+- (JTP) Ing. LUCERO CATANIA, María Belén
+- (JTP) Ing. UBOLDI, María Emilia
+- (JTP) MIRANDA, María del M.
+- (JTP) Ing. MEDINA, Natalia
+- (ADG) ACEVEDO, Andreína
+- (JTP) MARTÍNEZ, Lautaro
+- ————————————
+- 2º | III | CÁLCULO III | 6 | (ASOC) GALANTE, Fernanda
+- (ADJ) CAMAZANO, M. Inés
+- (ADJ) TRIMARCO, M. Victoria
+- (JTP) BULACIO, M. Belén
+- ————————————
+- FÍSICA III | 8 | (TIT) Dr. NIEVA, Nicolás
+- (ADJ) MOLINA, M. Laura
+- (JTP) LEAL, Néstor Sebastián
+- (JTP) VILCA, Víctor Eduardo
+- (JTP) TOLOSA, Martín Rodrigo
+- (ADG) VAZQUEZ, Juan Pablo
+- (ADG) HEMSY, Axel
+- ————————————
+- MECÁNICA TÉCNICA | 4 | (TIT) Dr. Ing. ETSE, José Guillermo
+- (ASOC) Ing. MOHAMED, Sergio Fernando
+- (ASOC) Dr. Ing. VRECH, Sonia Mariel
+- (ADG) Ing. GRITTI MONTESINOS, Germán
+- (ADG) Ing. BARBOZA, Paula
+- ———————————-
+- DISEÑO ASISTIDO | 4 | (ASOC) Ing. GALVAN, Luis Ariel
+- (ADJ) Ing. DONAIRE BURGOS, Martín Jorge
+- (JTP) Ing. FERNANDEZ, Ricardo Antonio
+- (ADG) Ing. GUTIÉRREZ, Jorge Osvaldo
+- ————————————
+- IV | CÁLCULO IV | 6 | (TIT) REAL, Silvina
+- (ADJ) SAAVEDRA FRESIA, Cecilia
+- (ADJ) TRIMARCO, Gabriel
+- (JTP) GALLARDO, Eugenia
+- ————————–
+- PROBABILIDAD Y ESTADÍSTICA | 5 | (TIT) Ing. NAIDICZ DE FRIDRIJ, Paula Lorena
+- (ADJ) Lic. GIANNINI, María Isabel
+- (JTP) MIGNONE, M. Florencia
+- (JTP) ECHAZÚ, M. Gabriela
+- ————————–
+- ESTABILIDAD I | 6 | (TIT) Ing. MOLINA TRIVIÑO, Analía de los Ángeles
+- (ASOC) Ing. DIP, Oscar
+- (ADJ) Ing. CESANO, Dante Mario
+- (ADJ) Ing. MIRRA, Gustavo Rafael
+- (JTP) Ing. ARGAÑARAZ SÁENZ, Paula Luciana
+- (ADG) Ing. DEMAGISTRI, Agustín
+- (ADG) Ing. TETTA, Gonzalo Emmanuel
+- ————————–
+- GEOLOGÍA BÁSICA | 5 | (ASOC) Dra. Liliana Abascal
+- (ADG) Ing. ARÉVALO, Pablo Agustín
+- ————————–
+- 3º | V | ESTABILIDAD II | 6 | (ASOC) Ing. SEGURA, Francisco Ramón
+- (ASOC) Dr. Ing. SFER, Domingo
+- (ADJ) Ing. HERNÁNDEZ, Carlos Manuel
+- (JTP) Dr. Ing. LUCERO, Javier Bernardo
+- ————————–
+- ESTUDIOS DE MATERIALES I | 6 | (TIT) Dr. Ing. ETSE, José Guillermo
+- (ADJ) Ing. MEDINA, Estela Lourdes
+- (JTP) Ing. ARGAÑARÁZ, Ramiro Fabián Estanislao
+- (ADG) Ing. OJEDA, Carlos Emilio
+- (ADG) Ing. BARBOZA, Paula
+- ————————–
+- MECÁNICA DE LOS FLUIDOS | 6 | (ASOC) Ing. SLY, Amanda Elizabeth
+- (ADJ) Ing. PALACIOS, Silvia Adriana
+- (JTP) Dr. Ing. BAZZANO, Flavia Marcela
+- (JTP) Ing. GRANDE, Diego Federico
+- (ADG) Ing. ANTOLINI, Luciano
+- ————————–
+- TOPOGRAFÍA Y GEODESIA | (ADJ) Ing. ODSTRCIL, Guillermo
+- (JTP) Ing. CANEVARO, Sebastián
+- (ADG) Ing. ECHAZÚ, Otto
+- —————————–
+- VI | ESTABILIDAD III | 6 | (ASOC) Mg. Ing. MADARIAGA, Gerardo César
+- (ADJ) Dr. Ing. ISLA CALDERÓN, Facundo Andrés
+- (JTP) Ing. CORREA MEDINA, Pablo José
+- ———————
+- ESTUDIOS DE MATERIALES II | 6 | (TIT) Msc. Ing. ANAYA, Hugo Daniel
+- (ASOC) Ing. AMIN, Domingo Luis
+- (JTP) Ing. ARÍAS, Cristina del Valle
+- (JTP) Ing. ISAS PEDRAZA, Daniel Rodrigo
+- (ADG) Ing. BARBOZA, Paula
+- (ADG) Ing. GARCÍA, Sergio
+- ————————–
+- HIDRÁULICA BÁSICA | 6 | (TIT) Ing. PAZ, Hugo Roger
+- (ASOC) Ing. SLY, Amanda Elizabeth
+- (JTP) Dr. Ing. BAZZANO, Flavia Marcela
+- ————————–
+- MECÁNICA DE LOS SUELOS | 6 | (TIT) Ing. PAGANI, Sergio José
+- (ASOC) Dr. Ing. JACINTO, Carlos Abel
+- (JTP) Ing. SANTUCHO, Exequiel Miguel Ángel
+- (JTP) Ing. KARAMANEFF, Pablo Martín
+- (ADG) Ing. CAPUA, Daniel Matías Nicolás
+- ————————–
+- 4º | VII | ESTABILIDAD IV | 5 | (TIT) Dr. Ing. LUCCIONI, Bibiana María
+- (TIT) Mg. Ing. GUTIERREZ, Sergio Eduardo
+- (ASOC) Dr. Ing. ISLA CALDERÓN, Facundo Andrés
+- (JTP) Dr. Ing. ALMENAR, Martín Ernesto
+- ————————–
+- HORMIGÓN I | 7 | (TIT) Ing. CESANO, Sergio Daniel
+- (ASOC) Ing. ROBLEDO, Juan Guillermo
+- (ADG) Ing. ISAS PEDRAZA, Daniel Rodrigo
+- (ADG) Ing. LUCERO, Enrique Mauricio
+- ————————–
+- HIDROLOGÍA | 6 | (TIT) Ing. DIAZ, Leandro Raúl
+- (ASOC) Ing. COMBA, Aníbal
+- (ADJ) Ing. LAZARTE SFER, Roberto R.
+- (JTP) Ing. ESPINOSA ROJAS, Hebe Amparo
+- (ADG) Ing. GERBASONI, Gustavo Javier
+- ————————–
+- DISEÑO GEOMÉTRICO VIAL | 7,5 | (ASOC) Ing. GUZMÁN, Juan Carlos
+- (ASOC) Ing. ASCÁRATE, José Ricardo
+- (ADJ) Ing. HERNÁNDEZ, Sergio Antonio
+- (ADJ) Ing. OJEDA, Carlos Emilio
+- (JTP) Ing. SOSA MÁRMOL, Agustín
+- (JTP) Ing. USANDIVARAS, María Teresita
+- ————————–
+- VIII | HORMIGÓN II | 6 | (TIT) Dr. Ing. PÉREZ, Gustavo Ariel
+- (ADG) Ing. BENITO, Gustavo Augusto
+- ————————–
+- OBRAS BÁSICAS VIALES | 5 | (ASOC) Ing. LOMBANA, Evaristo José
+- (ASOC) Ing. HERNÁNDEZ, Sergio Antonio
+- (ADJ) Ing. OJEDA, Carlos Emilio
+- (JTP) Ing. SOSA MÁRMOL, Agustín
+- (JTP) Ing. USANDIVARAS, María Teresita
+- ————————–
+- HIDRÁULICA APLICADA I | 6 | (TIT) Ing. BARBER, Hebe Marta
+- (ADJ) Ing. AGUIRRE, Héctor David
+- (ADG) Ing. NANNI, Florencia
+- (ADG) Ing. CAMPRA, María Agustina
+- ————————–
+- CIMENTACIONES | 6 | (TIT) Ing. PAGANI, Sergio José
+- (ASOC) Ing. MOHAMED, Sergio Fernando
+- (JTP) Ing. OLIVER, Marcelo Javier
+- ————————–
+- 5º | IX | CONSTRUCCIONES SISMORRESISTENTES | 6 | (TIT) Dr. Ing. RAMALLO, Juan Carlos
+- (ADJ) Dr. Ing. ARÁOZ, Gabriel Francisco
+- (ADG) Ing. CORREA MEDINA, Pablo José María
+- (ADG) Ing. BARLEK MENDOZA, Pablo Mariano
+- ————————–
+- ESTRUCTURAS METÁLICAS Y DE MADERA | 6 | (TIT) Ing. ROBLEDO, Juan Guillermo
+- (ADJ) Ing. RODRÍGUEZ SALINAS, Fátima Beatriz
+- (JTP) Ing. DÍAZ FONTDEVILA, María Alejandra
+- (ADG) Ing. BALLESTY, Alejandro
+- ————————–
+- HIDRÁULICA APLICADA II | 6 | (TIT) Ing. ARÉVALO, Ricardo Atilio
+- (JTP) Ing. PALACIO, Dolores
+- (ADG) Ing. DÍAZ VILLALBA, Melina Rossana
+- ———————
+- DISEÑO Y CONSTRUCCIÓN DE PAVIMENTOS | 6 | (TIT) Mg. Ing. CHANTA, Sebastián
+- (ASOC) Ing. GUZMÁN, Juan Carlos
+- (ADJ) Ing. RODRÍGUEZ, Horacio Roberto
+- (JTP) Ing. RUIZ MAGRINI, Gabriel Fernando
+- ————————–
+- X | ARQUITECTURA Y URBANISMO | 6 | (ASOC) Ing. ISRAILEV, Mario
+- (JTP) Ing. SIR, Mónica Claudia
+- (ADG) Ing. TEPLITZKY, Santiago Ezequiel
+- ————————–
+- INSTALACIONES COMPLEMENTARIAS DE EDIFICIOS | 5 | (ASOC) Ing. ARÉVALO, Ricardo Atilio
+- (ADJ) Ing. MURAKI, Luis Eduardo
+- ————————–
+- DERECHO Y CIENCIAS SOCIALES EN ING. | 5 | (ADJ) Agr. CÁRDENAS, Eduardo René
+- (ADJ) Abog. MARTORELL, Juan José
+- (JTP) Abog. CABRERA ARÁOZ, Rodrigo
+- (JTP) Ing. LÓPEZ KUCHUDIS, Benjamín
+- (JTP) Agr. BALLESTEROS, Patricio
+- (JTP) Dra. Ing. ÍÑIGO, María Emilia
+- ————————–
+- ECONOMÍA Y EVALUACIÓN DE PROYECTOS | 4 | (ASOC) Ing. BLANCA, Alberto Daniel
+- (ADJ) Ing. SANCHEZ LORIA, Carlos María
+- (JTP) Dr. Ing. DAZIANO, María Alejandra
+- ————————–
+- ORGANIZACIÓN Y CONDUCCIÓN DE OBRAS | 5 | (TIT) Dr. Ing. DAZIANO, María Alejandra
+- (ADJ) Ing. CHANTA, Sebastián
+- (JTP) Ing. GRITTI MONTESINOS, Germán
+- (JTP) Ing. RUIZ MAGRINI, Gabriel Fernando
+- ————————–
+- 6º | XI | PRUEBA DE SUFICIENCIA EN INGLÉS | (ASOC) BENNASAR, M. Rosa
+- (ADJ) LAU, M. Bernarda
+- (JTP) ASSAD, Alicia Josefina
+- (JTP) ABBOUD, Jorge
+- (ADG) MÁRQUEZ, M. Jimena
+- (ADG) SORIA, Emilse
+- ————————–
+- PRÁCTICA PROFESIONAL SUPERVISADA | 12,5 | –
+- PROYECTO FINAL | 12,5 | –

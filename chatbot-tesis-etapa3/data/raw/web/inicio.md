@@ -16,7 +16,9 @@ INVESTIGACIÓN
 
 FACET INFORMA NOTICIAS
 
-FacetInforma La FACET es sede de la Primera Jornada de Trabajo en Altura, un espacio de formación y compromiso con la seguridad laboral
+FacetInforma Investigadores de la FACET desarrollaron un módulo innovador para recuperar y reciclar agua de fluidos salinos
+
+La FACET es sede de la Primera Jornada de Trabajo en Altura, un espacio de formación y compromiso con la seguridad laboral
 
 La FACET será sede de la Primera Jornada de Trabajo en Altura en Tucumán
 
@@ -33,8 +35,6 @@ La FACET acercó a sus estudiantes a la industria del Oil & Gas a través de dos
 Estudiantes de la FACET visitaron el Data Center del Poder Judicial de Tucumán
 
 La FACET realizará jornadas de formación sobre la industria del Oil & Gas junto a Latitud 45
-
-La FACET acompañará a seis estudiantes en la Regional Latinoamericana de Programación
 
 Suscríbete a este canal
 

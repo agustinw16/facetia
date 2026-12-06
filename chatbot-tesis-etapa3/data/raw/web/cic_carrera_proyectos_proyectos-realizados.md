@@ -1,0 +1,291 @@
+# PF Realizados
+Fuente: https://www.facet.unt.edu.ar/cic/carrera/proyectos/proyectos-realizados/
+Ultima modificacion en la web: 03/12/2026
+
+Proyectos Finales Realizados
+
+Los Proyectos Finales completos estan disponibles en la Biblioteca Central de la FACET .
+
+Año 2025, 2024, 2023, 2013, 2012 , 2011 , 2010 , 2009 , 2008 , 2007 , 2006 , 2005 , 2004 , 2003 , 2002 , 2001
+
+- Año 2025 (28 egresados)
+- Egresado | Tutor | Docente Colaborador | Tema | Fecha
+- LANGELLA, Juan Carlos | ARGAÑARÁZ, Ramiro Fabián Estanislao | INTERSECCIÓN AVENIDA ROCA Y RUTA PROVINCIAL N° 314 EN TAFÍ VIEJO. ANÁLISIS DEL FUNCIONAMIENTO, PROBLEMÁTICA Y PLANTEO DE SOLUCIÓN AL CRUCE DE ALTO RIESGO EN LA ENTRADA A TAFÍ VIEJO POR LA RUTA PROVINCIAL | 22/04/2025
+- ROJAS MICHAL, Luis | SOSA MARMOL, Agustin | ByPass San Javier entre la Ruta Provincial N° 338 con la Ruta Provincial N° 340 | 29/04/2025
+- LAZARTE, José Manuel | DAZIANO, Maria Alejandra | Desafíos de la modelación numérica en el diseño de fundaciones combinadas platea pilotes | 29/04/2025
+- OCARANZA, Juan Pablo | ROBLEDO, Juan Guillermo Ángel | Diseño y cálculo estructural de una nave industrial de 1800 m2 con puente grúa de 50 kN de capacidad | 08/05/2025
+- ALVARADO, Agustina Noemí | FERNÁNDEZ, Rubén Ignacio | Planta mecánica de separación para RSU en la ciudad de Salta Capital | 23/05/2025
+- RODRÍGUEZ CANADA, Leandro | GUZMÁN, Juan Carlos | Análisis de alternativas para la optimización de intersecciones viales: soluciones para reducir la inseguridad vial y congestión en Ruta Nacional 38 entre km 750 y 756 (León Rouges Villa Quinteros Río Seco). | 04/06/2025
+- FLORES VASQUEZ, Junior José | GUTIÉRREZ, Sergio Eduardo | Evaluación y cálculo estructural de la construcción en voladizo de hormigón armado . Ejemplo: Caso en Etura, España | 19/06/2025
+- NAHUZ, Juan Manuel | ALMENAR, Martin Ernesto | Diseño y determinación de la eficiencia de una losa de hormigón postesado con sistema no adherido | 03/07/2025
+- VILLAFANE GÓMEZ, Matías Ernesto | DAZIANO, Maria Alejandra | Evaluación de la capacidad de carga de un puente postesado sobre el vertedero de una presa de embalse | 04/07/2025
+- LEON, Agustín | ASCÁRATE, José Ricardo | Prefactibilidad de una conexión Aeropuerto Internacional Benjamín Matienzo- Plaza Alberdi mediante el aprovechamiento de infraestructura ferroviaria existente. | 08/08/2025
+- PAEZ, María Ailén | ARGAÑARÁZ, Ramiro Fabián Estanislao | Loteo y diseño de infraestructuras para un barrio de viviendas en Famaillá, Tucumán | 13/08/2025
+- BARRIONUEVO, Paolo | LOMBANA, Evaristo José | ANALISIS Y DISEÑO DE DOS INTERSECCIONES EN LOS ACCESOS A LA CIUDAD DE MONTEROS Y DISEÑO ESTRUCTURAL DE PAVIMENTO DEL TRAMO DE LA RUTA NACIONAL No 38 COMPRENDIDO ENTRE AMBAS INTERSECCIONES | 16/09/2025
+- OCAMPO, Pablo | CHANTA, Sebastián | Diseño mecanicista de pavimentos flexibles para la ciudad de San Miguel de Tucumán | 09/10/2025
+- DEPETRIS, Micaela | DAZIANO, Maria Alejandra | Estabilidad de una presa de materiales sueltos mediante métodos de equilibrio límite | 31/10/2025
+- CUTIN, Marcos | ROBLEDO, Juan Guillermo Ángel | DISEÑO,CALCULO Y ANÁLISIS DE UN TANQUE METÁLICO DESTINADO AL ALMACENAMIENTO DE SALMUERA DE LITIO | 06/11/2025
+- BOERO, Felipe | DAZIANO, Maria Alejandra | INTERVENCIONES TÉCNICAS EN EL VERTEDERO DE EL CADILLAL: REPARACIÓN, REHABILITACIÓN Y MEJORAMIENTO | 11/11/2025
+- BAUQUE, Tamara | LAZARTE SFER, Roberto Ricardo | PROYECTO DE SANEAMIENTO PLUVIAL PARQUE -LA HOYA- YERBA BUENA | 26/11/2025
+- ASTUDILLO BO, Lister | CESANO, Sergio Daniel | Análisis estructural y su importancia en el diseño | 02/12/2025
+- QUINTEROS GARRO, Pablo Gastón | AGUIRRE, Héctor David | ANALISIS DE UN NUEVO PUENTE DE LA RN N°9 SOBRE EL RÍO SALÍ MEDIANTE MODELACIÓN BIDIMENSIONAL | 03/12/2025
+- ABREGÚ, Mariano Esteban | AGUIRRE, Héctor David | Diagnóstico Hidrológico de la cuenca urbana de la calle 24 de septiembre entre calles Suipacha y Bernabé Araoz en San Miguel de Tucumán | 09/12/2025
+- ALONSO LEAL, Camila | LUEGE, Mariela | Simulación numérica del comportamiento estructural del hormigón a edad temprana | 11/12/2025
+- DÍAZ, Diego Fenando Jesus | LOMBANA, Evaristo José | ANÁLISIS INTEGRAL DEL FUNCIONAMIENTO DEL TRAMO DE INGRESO A LA CIUDAD DE TAFÍ VIEJO POR AV. JULIO A. ROCA: IDENTIFICACIÓN DE PROBLEMÁTICAS Y PROPUESTA DEMEJORAS EN SEGURIDAD Y ORDENAMIENTO DEL TRÁNSITO | 12/12/2025
+- GALLEGO CAMPS, Juan Pablo | RAMALLO, Juan Carlos | COMPORTAMIENTO ESTRUCTURAL DE UN MISMO EDIFICIO EMPLAZADO EN ZONAS CON DIFERENTES NIVELES DE PELIGROSIDAD SÍSMICA | 17/12/2025
+- FARÍAS, Juan Pablo | ARÉVALO, Ricardo Atilio | Red Colectora Cloacal para la Localidad de San Andrés, Tucumán | 19/12/2025
+- BARTOLONI, Jorge Luis
+- HACHE, Agustin | RODRIGUEZ SALINAS, Fátima Beatriz | Diseño de estructura auxiliar (JIG STAND) para cambio de ciclones de regenerador de la unidad de Craqueo Catalítico Fluidizado (Unidad de FCC) de una refinería de petróleo | 22/12/2025
+- VARELA FREIRE, José | RAMALLO, Juan Carlos | PUENTE COLGANTE PEATONAL: SOLUCION EFICIENTE A UN PROBLEMA RECURRENTE. | 26/12/2025
+- LÜDEMANN, Patricio Joaquin | PALACIO, Dolores | Saneamiento del Barrio Eucaliptus, diseño de la red de agua potable, red cloacal, desagüe pluvial y gestión de los residuos sólidos | 20/03/2026
+
+- Año 2024 (29 egresados)
+- Egresado | Tutor | Docente Colaborador | Tema | Fecha
+- APEL, Ionathan | LUEGE, Mariela | – | Simulación computacional de la interacción suelo-estructura en estructuras de mampostería sujetas a asentamientos por consolidación de suelos | 19/04/2024
+- BAZAN, Maite | ARÁOZ, Gabriel Francisco | – | ANÁLISIS ESTÁTICO NO LINEAL (PUSHOVER) DE TABIQUES SISMORRESISTENTES. | 03/05/24
+- BOURGUIGNON, Joaquin | JACINTO, Abel Carlos | – | Diseño de la cimentación de un tanque de acero para almacenamiento de salmuera | 14/06/24
+- NICOLAS, Laura | ROBLEDO, Juan Guillermo Ángel | – | DISEÑO Y CÁLCULO DE CUBIERTA METÁLICA PARA EL ESTADIO MULTIPROPOSITO DE LA CIUDAD DEPORTIVA DE ALTO COMEDERO | 28/06/24
+- SAVEDRA VELAZQUEZ, Darío | ANAYA, Hugo Daniel | – | Comportamiento de la ceniza del bagazo de la caña de azúcar y de las fibrillas de caucho frente al ataque de sulfato en el hormigón | 03/07/24
+- VEGA, Miguel Tupac | LOMBANA, Evaristo José | – | Ruta Provincial N° 306 – Tramo: Intersección con RN N° 9 – Av. 30 de Noviembre (San Andrés). Análisis de circulación vehicular y propuesta de ampliación de capacidad del tramo y optimización de accesos al Barrio San Andrés. Mejoramiento de intersecciones de RP N° 306 con Av. Alem y Av. 30 de Noviembre, desde el punto de vista del diseño geométrico y la seguridad del usuario | 04/07/24
+- PALOU, Lucio Nil | DIP, Oscar | – | Estudio Comparativo entre los Diseños Sismorresistentes resultantes de la aplicación de la Norma INPRES-CIRSOC 103 Versión 2013 y Versión 1991 a una Estructura de Hormigón Armado para Alojamiento de Compresor de Carga de Gas Natural Comprimido en la Provincia de Tucumán. | 04/07/24
+- Guaimás, Humberto Rafael | Fernandez, Rubén Ignacio | PALACIO, Dolores | TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS SÓLIDOS URBANOS (RSU) DEL MUNICIPIO DE BELLA VISTA. PROVINCIA DE TUCUMAN | 15/08/24
+- BUDEGUER, Paulo | GIMÉNEZ, Celia | – | Análisis y propuesta para una mejora de la intersección entre Ruta Nacional 38 y Ruta Provincial 329 | 10/09/24
+- Nieman, Eliseo | LOMBANA, Evaristo José | – | Análisis de funcionamiento y problemática de accesos clandestinos a la Avenida Circunvalación, desde Los Aguirres hasta Av. Pedro Miguel Aráoz y propuesta de Mejoras en la seguridad y ordenamiento del tránsito. | 13/09/24
+- SOLLAZZO, Nicolas | GUTIÉRREZ, Sergio Eduardo | – | Reparación de Daños y Refuerzo Estructural en edificios patrimoniales de mampostería | 30/09/24
+- VILLALBA, Nancy | SEGURA, Francisco Ramón | JACINTO, Abel Carlos | Diseño y análisis comparativos de fundaciones para sala de calderas | 10/10/24
+- PEREZ, Luis Gonzalo | GIMÉNEZ, Celia | – | Urbanizacion de tramo de ruta 305 | 10/10/24
+- JAKOBSEN, Norman Erik | RAMALLO, Juan Carlos | – | Factibilidad de ejecución de puente vehicular y peatonal sobre calle San Juan, altura 1200-1300 San Miguel de Tucumán | 25/10/24
+- MIRABAL, Ana Belen | ARÁOZ, Gabriel Francisco | – | Estudio y modelación de amortiguadores sintonizados para edificios | 31/10/24
+- ACUÑA VALDEZ, Félix | HERNÁNDEZ, Sergio Antonio | – | “Propuesta de Proyecto de Distribuidor de Tránsito en la bifurcación de la Ruta Provincial N° 315 y Av. Camino del Perú” | 15/11/24
+- VICEDO SERRANO, Álvaro | ROBLEDO, Juan Guillermo Ángel | DEMAGISTRI, Agustin | “APLICACIÓN DE LA METODOLOGÍA BIM EN EL DISEÑO Y DESARROLLO DE UNA VIVIENDA UNIFAMILIAR” | 15/11/24
+- GALARZA, Solana Milagros | DAZIANO, Maria Alejandra | – | Análisis de las causas del colapso del muro de ala de un azud derivador y propuesta para un nuevo diseño | 15/11/24
+- CISTERNA, Elda | CASEN, Segundo Alejandro | – | Puente vehicular sobre Av. Sarmiento. Propuestas de construccion de puente a modo de ejemplo de reemplazo del puente carretero existente | 28/11/24
+- GONZA, Andres
+- Brizuela, Matías | RAMALLO, Juan Carlos | – | Caso de estudio: Análisis técnico – económico del diseño sismorresistente por capacidad de un edificio en altura en S.M. de Tucumán | 29/11/24
+- CORONEL, Gabriel | HERNÁNDEZ, Sergio Antonio | – | Propuesta de Proyecto de Distribuidor de Tránsito en el acceso a la Localidad de Santa Lucía de la Ruta Provincial N° 307 | 03/12/24
+- ARMATTA, Agustín | ARÉVALO, Ricardo Atilio | PALACIO, Dolores | “Diseño de la Red de Agua Potable y Desagües cloacales del Barrio 24 de Febrero, San Pedro, Jujuy” | 06/12/24
+- VON BUREN, José Antonio | PAZ, Hugo Roger | – | Geomorfológico-hidráulico en río El Abra, provincia de Catamarca | 17/12/24
+- PALOU MICELI, Francisco | NANNI, Florencia | Aguirre, Hector David | Estudio hidráulico de puente sobre el Arroyo Pajas Coloradas, Ruta Provincial No 304 | 19/12/24
+- TOLABA, Javier | ARÉVALO, Ricardo Atilio | PALACIO, Dolores | Tratamiento de las Aguas Residuales de Purmamarca, Jujuy | 19/12/24
+- RAED RUSCO, Matías | SFER, Domingo | Isla Calderon, Facundo Andres | ANALISIS EXPERIMENTAL DEL IMPACTO SOBRE VIGAS DE ACERO Y HORMIGON | 21/02/2025
+- NAVAL, Santiago | GUZMÁN, Juan Carlos | – | Análisis Propuesta para la Interconexión entre la zona Oeste y Este de Tucumán | 27/02/2025
+- LAZARTE, Lauren | GIMÉNEZ, Celia | – | Pavimentación de la ruta 305 desde El Sunchas hasta intersección con el río Sucio y/o La Sala | 07/03/2025
+
+- Año 2023 (35 egresados)
+- Egresado | Tutor | Docente Colaborador | Tema | Fecha
+- PRADO, Santiago | LOMBANA, Evaristo José | – | Análisis de funcionamiento Distribuidor Alto Nivel en intersección Rutas Nacionales N° 38 y N° 157. Identificación y evaluación de problemas de interferencias entre flujos de tránsito y propuesta de optimización desde la óptica de la seguridad de los usuarios y el diseño geométrico | 10/04/23
+- NAVARRO, GONZALO | JACINTO, Abel Carlos | PONS, María Eugenia | Estudio de la respuesta mecánica de mezclas de suelo-sal | 27/04/23
+- VILLALUENGA, Sofía | Fernandez, Rubén Ignacio | PALACIO, Dolores | Tratamiento y disposición final de los residuos Sólidos Urbanos (RSU) del municipio de Graneros, Provincia de Tucumán | 10/05/23
+- TOLEDO VINTIÑI, MARIO MIGUEL | Fernandez, Rubén Ignacio | PALACIO, Dolores | Diseño de vertedero de residuos sólidos urbano (RSU) para la ciudad deJuan Bautista Alberdi, provincia de Tucumán. | 30/05/2023
+- ROUGES, Pablo | RAMALLO, Juan Carlos | – | Propuesta para la reconstrucción de un puente | 07/06/23
+- CRUZ, Ramón Agustín | GRELLET, Julio | SALINAS, Fátima | ANALISIS Y DISEÑO ESTRUCTURAL DE LA CUBIERTA Y CERRAMIENTO LATERAL DE UN AEROPUERTO INTERNACIONAL. | 16/06/23
+- GEPNER, Martín
+- PORTALES, FRANCO | GUZMÁN, Juan Carlos | – | Propuesta de proyecto de costanera sobre rio Grande en el barrio Los Perales, San Salvador de Jujuy. | 25/07/23
+- ANTOLINI, Luciano | GUZMÁN, Juan Carlos | ABASCAL, Liliana | Análisis Geomecánico Preliminar y Propuestas Ingenieriles de Control de la Caída de Bloques en la Ruta Provincial No 307, entre los kilómetros 23 y 40, Provincia de Tucumán | 4/08/23
+- CAPUA, Nicolas | DAZIANO, Maria Alejandra | JACINTO, Abel Carlos | Reducción del tiempo de cálculo computacional en análisis dinámicos de presas de materiales sueltos | 29/08/23
+- GAETE, Francisco | LUCCIONI, Bibiana María | – | Respuesta de tanques de almacenamiento de combustible frente a cargas de impacto | 08/09/23
+- GUZMAN, Ramiro | CHANTA, Sebastián | PALAZZI, Silvia | Estudio, construcción y evaluación de un tramo de prueba de base estabilizada con ceniza del bagazo de la caña de azúcar (CBCA) | 15/09/23
+- MARTORELL, Naomi
+- ALMARAZ, Maria Paula | PAZ, Hugo Roger | – | Diseño geométrico de azud derivador de caudales Complejo Piedra Larga – Río Hondo, provincia de Catamarca. | 26/09/23
+- SCHILMAN, Bárbara | DAZIANO, Maria Alejandra | CORREA MEDINA, Pablo José Martín | ANÁLISIS COMPARATIVO DE MÉTODOS DE PLANIFICACIÓN DE PROYECTOS: RUTA CRÍTICA, LAST PLANNER SYSTEM Y CADENA CRÍTICA | 05/10/23
+- DOMINGUEZ ROSSI, Osvaldo | SOSA MARMOL, Agustin | – | Estudio y diseño de conexión de rutas N° 305 con N° 321 | 10/10/23
+- GARAY, Santiago | ALMENAR, Martin Ernesto | – | Muros de Sostenimiento Prefabricados con Hormigón Reforzado con Fibras. | 18/10/23
+- HERRERA, Lucas Gabriel | SFER, Domingo | – | Estacionamiento Subterráneo en Plaza Irigoyen de San Miguel de Tucumán | 06/11/23
+- ALVAREZ PICCINETTI, Mariela | PALACIO, Dolores | DIAZ, Leandro | Análisis del sistema de Provisión de Agua Potable a San Pedro de Colalao y propuesta de mejoramiento | 16/11/23
+- RUIZ MAGRINI, Gabriel | DAZIANO, Maria Alejandra | – | Diseño y desempeño: estudio comparativo sobre las subpresiones en la fundación de una presa de hormigón | 28/11/23
+- FIGUEROA, Alvaro | BAZZANO, Flavia Marcela | AGUIRRE, Héctor David | Herramientas para el manejo de eventos hidrológicos extremos en el Canal Maestro de Desagües Sur del Gran San Miguel de Tucumán | 01/12/23
+- MERLETTI, Máximo | GUZMÁN, Juan Carlos | – | ESTUDIO PARA LA MEJORA DEL TRÁNSITO EN LA BANDA DEL RIO SALI- INTERSECCIÓN AVENIDA SAN MARTIN CON RP306 Y CALLE MARIO BRAVO | 11/12/23
+- VILLALONGA, Agustin | LOMBANA, Evaristo José | – | Acceso Norte San Miguel de Tucumán RN N°9. Análisis de funcionamiento y problemática del cruce Diagonal Lisandro de la Torre (acceso principal a capital) y Avenida Francisco de Aguirre. Propuesta de mejoras en la seguridad y ordenamiento del tránsito. | 15/12/23
+- CUELLAR, Esteban | PALACIO, Dolores | – | Diseño de las redes de Agua Potable y de Desagües Cloacales con tratamiento de efluentes, para un loteo en Pichanal | 20/12/23
+- ARGIRÓ, Leandro | LOMBANA, Evaristo José | – | Análisis y diseño de conexión entre Los Nogales y Ruta Provincial N° 305 | 20/12/23
+- SALAS, Ignacio José | RAMALLO, Juan Carlos | ARÁOZ, Gabriel Francisco | Paneles reforzados de EPS. Un sistema estructural alternativo | 20/12/23
+- SALGUERO, Fabián Nicolás | LOMBANA, Evaristo José | – | Circulación por Avenida Camino del Perú. Análisis de la problemática existente entre intersección con Avenida Belgrano/Perón y empalme con Ruta Provincial Nº 315. Propuestas de ampliación de capacidad y mejoras en intersección con calle Frías Silva y encuentro con RP Nº 315 | 21/12/23
+- AVELLANEDA, Simón | CHANTA, Sebastián | PALAZZI, Silvia | Estudio sobre la estabilización iónica de suelos | 21/12/23
+- BELLAVILLA, Pablo | CASEN, Segundo Alejandro | AMÍN, Domingo Luís | Evaluación estructural sísmica de un edificio en altura dimensionado según las normas CIRSOC 201-1982 e INPRES CIRSOC 103-1991 frente a las normativas actuales | 01/03/24
+- BELLAVILLA, Horacio
+- LEDDA, Bruno | LUCERO, Javier | – | Modelación numérica del sistema Platea-Pilotes ajustada experimentalmente a un edificio en construcción | 22/03/24
+- LIZARRAGA, Agustina
+- MORENO, Guadalupe | ALMENAR, Martin Ernesto | Gutierrez, Sergio Eduardo | Análisis Estructural del comportamiento de un Edificio Patrimonial de mampostería. | 22/03/24
+- NEDER, Nahir | Fernandez, Rubén Ignacio | PALACIO, Dolores | TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS SOLIDOS URBANOS PARA LA CIUDAD DE LORETO, SANTIAGO DEL ESTERO | 26/03/24
+- GONZALEZ, Lucila | DIP, Oscar | – | Diseño Sísmico de Estructura de Hormigón Armado para Edificio: Estudio Comparativo entre la Buena Práctica en la aplicación de la norma INPRES CIRSOC 103 versión 2013 y una Práctica Errónea Comúnmente Utilizada. | 26/03/24
+
+- Año 2022 (26 egresados)
+- Egresado | Tutor | Docente Colaborador | Tema | Fecha
+- RUIZ, María Ximena | GRELLET, Julio | RODRÍGUEZ SALINAS, Fátima | Análisis y diseño de una cisterna de acero pernado de 4500 m 3 de capacidad para una planta potabilizadora. | 08/04/22
+- SUÁREZ, Lucas Matías | ARÁOZ, Gabriel Francisco | – | Estudio comparativo de criterios de diseño sismorresistente | 18/04/22
+- ROMANINI Franco Patricio | GUZMÁN, Juan Carlos | – | Optimización de accesos vehiculares en las ciudades de Lules y San Pablo sobre la RP 301 | 19/04/22
+- ORTIZ, Verónica | ASCÁRATE, José Ricardo | – | Análisis de creación de un Sistema de Transporte BRT (Bus Rapid Transit) para la ciudad de Concepción- Provincia de Tucumán | 21/04/22
+- GOYENECHE, Laureano | CESANO, Sergio Daniel | – | Diseño, Cálculo Estructural y Presupuesto de Construcción de Torre de Control de Tránsito Aéreo para Aeródromo de General Enrique Mosconi – Salta” | 15/06/22
+- QUINTANA, Daniel Nicolás | BARLEK, Pablo | – | Diseño de edificio estructurado con tabiques sismorresisntes acoplados en zona de elevada peligrosidad sísmicaA | 16/06/22
+- CORREA, María Bernarda | BAZZANO, Flavia Marcela | NANNI, María Florencia | Estudio hidrológico integral de la cuenca de aporte del Canal Maestro de Desagües Sud del Gran San Miguel de Tucumán. | 19/08/22
+- CORNELLI, María Fernanda
+- CÓRDOBA, José Alberto | BLANCA, Rafael | – | Estudio de métodos tradicionales utilizados en el diseño de submurales y excavación para múltiples subsuelos. | 25/08/22
+- CISNEROS, José | CHANTA, Sebastián | CHANTA, Sebastián | Estudio del comportamiento de la escoria de fundición gris y del residuo de perlita expandida (RPE) en mezclas asfálticas | 23/09/22
+- CASTRO, Delfina
+- TONELLO, Rocío | LOMBANA, Evaristo José | – | Acceso a ciudad Banda del Rio Sali por puente Lucas Córdoba. Análisis del funcionamiento de la infraestructura vial existente. Diagnóstico y propuesta de mejoras tendientes a la sistematización y ordenamiento del tránsito solicitante | 29/08/23
+- SALEM, Salomé | DAZIANO, Maria Alejandra | CORREA MEDINA, Pablo José Martín | Estado tensional de una presa de hormigón frente a un incremento del nivel máximo extraordinario | 06/10/22
+- CHEHUÁN, Santiago | ROBLEDO, Juan Guillermo Ángel | – | Diseño y cálculo estructural de un puente peatonal en centro deportivo de alto rendimiento en Banda del Río Salí, provincia de Tucumán | 06/10/22
+- BRACAMONTE, Brian Emmanuel | ASCÁRATE, José Ricardo | – | Reformulación de la intersección ruta nacional nº 66 con ruta nacional nº 34, provincia de Jujuy | 11/11/22
+- MANSILLA, Darío Ignacio | GIMÉNEZ, Celia | – | Análisis y Diseño de la prolongación de Avenida Francisco de Aguirre y su conexión con Ruta Provincial N.º 315 | 18/11/22
+- NACUSSE, Enzo
+- MORENO, Pablo | LUEGE, Mariela | GUTIÉRREZ, Sergio Eduardo | Estrategias computacionales para la simulación de un muro de mampostería fisurado de la Casona Museo Histórico Provincial Nicolás Avellaneda | 24/11/22
+- SOTILLO, Mauricio | LOMBANA, Evaristo José | – | Acceso principal a la ciudad de Juan Bautista Alberdi. Propuesta de sistematización del tránsito y mejoramiento de la intersección por medio de la construcción de un distribuidor/ ordenador de flujos de tránsito | 07/12/22
+- GIUSTA, Catalina | ANAYA, Hugo Daniel | ISAS PEDRAZA, Rodrigo | RAS atenuada mediante el uso de residuo de neumáticos | 07/12/22
+- LEIRO APUD, Franco | MURAKI, Luis Eduardo | – | Calefacción urbana para un barrio privado de Tafí del Valle | 13/12/22
+- REARTE, Celeste | JACINTO, Abel Carlos | – | Influencia de las precipitaciones en la estabilidad de taludes | 14/12/22
+- PÉREZ CASTRO, Alexis | RAMALLO, Juan Carlos | ARÁOZ, Gabriel Francisco | Alternativas estructurales en viviendas sociales ubicadas en zonas sísmicas | 14/12/22
+- MOLINA, Ignacio Joaquín | AGUIRRE, Héctor David | NANNI, María Florencia | Protección de margen derecha del río Lules, zona rotura de calzada RP Nº 321 | 16/12/22
+- CAMPRA, Agustina | LUCCIONI, Bibiana María | – | Utilización de hormigones con fibra en pavimentos | 27/3/23
+
+- Año 2012 (27 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ASSIS, Gerardo J. | MOHAMED, Sergio F. | LOPEZ, Juan | Diseño y cálculo de una chimenea de acero y su correspondiente fundación
+- BOURGUIGNON, Sebastián | MARTEL, Eduardo | DAMI | Análisis estructural y soluciones constructivas de puente en arco para variante de puente Nº 2 del proyecto Fin del Mundo, Ruta Provincial Nº 307, KM. 30.5
+- CABALIN, María Victoria | AREVALO, Ricardo Atilio | – | Proyecto de un sistema de calefacción urbana por agua (Destrict Heating)
+- CARI, Rodolfo W. | MOHAMED, Sergio F. | – | Proyecto de la fundación para un edifico de gran altura
+- COSTAMAGNA, Federico Omar | AREVALO, Ricardo Atilio | – | Sistema contra incendio de la Facultad de Ciencias Exactas y Tecnología
+- DAMI, Gustavo | MARTEL, Eduardo | BOURGUIGNON | Análisis estructural y soluciones constructivas de puente en arco para variante de puente Nº 2 del proyecto Fin del Mundo, Ruta Provincial Nº 307, KM. 30.5
+- DANIEL, María Florencia | GUTIERREZ, Sergio E. | – | Método de diseño por capacidad aplicado a pilas de puentes ubicados en zonas sísmicas
+- DURAN LANG, José M. | MOHAMED, Sergio F. | – | Diseño y cálculo de tanque cisterna bajo norma API 650
+- ELIAS, Ignacio | DOMIAN, José E. | – | Evaluación del impacto ambiental en la explotación de un yacimiento de yeso
+- GALINDO, Gonzalo J. | DIP, Oscar | – | Implementación del diseño basado en desplazamientos en puentes de hormigón armado
+- KEMPF MIANA, Cristian José | MOHAMED, Sergio F. | – | Ejemplo de diseño sísmico de un edificio estructurado con pórticos de hormigón armado para zona sísmica 2
+- LOPEZ, Adrián Alejandro | PASCUAL, Alberto | – | Interacción Platea – Pilote
+- LOPEZ, Juan J. | MOHAMED, Sergio F. | ASSIS | Diseño y cálculo de una chimenea de acero y su correspondiente fundación
+- MAMANI, Gustavo A. G. | GIMENEZ, Celia | – | Diseño de distribuidor de tránsito en la intersección de R.N. Nº 38 y acceso a Famailla
+- MANZANARES, Ramiro Rodolfo | MOHAMED, Sergio F. | – | Análisis y verificación de la estructura de un aerogenerador
+- MENDEZ, Julio Alberto | MARTEL, Eduardo | – | Análisis estructural de un puente atirantado con obenques
+- OCARANZA, Santiago | ANAYA, Daniel y PONS, María Eugenia | SANCHEZ, Ricardo | Utilización de agregados reciclados provenientes de residuos de construcción y demolición (RCD) en bases y sub- bases granulares para pavimentos de carreteras
+- PIHUALA, Rodolfo Gerardo | BARLEK, José Rodolfo | TAPIA | Evaluación y rehabilitación de la superestructura de un puente metálico
+- RIVERO, Oscar Francisco | PALAZZI, Silvia B. | – | Diseño de una planta de tratamiento de R.S.U. para la comuna de “Ranchillos y San Miguel”
+- RUEDA, Raúl | GIMENEZ, Celia | – | Diseño de un distribuidor de tránsito en la intersección de RP Nº304 y RP Nº312 (Las Piedritas – Los Gutiérrez) S. M. ge Tucumán
+- RUIZ, Ricardo Osvaldo | BENITO, Raúl Dámaso | – | Estudio comparativo de micropilotes de hormigón armado
+- SACCOMANI, Rubén Alejandro | AREVALO, Ricardo Atilio | – | Diseño de la recolección de residuos y de una estación de transferencia de RSU para la comuna de La Florida
+- SANCHEZ, Lucas Martin | PALAZZI, Silvia B. | – | Estudio de la inclusión de residuos industriales de perlita expandida en hormigones autocompactantes
+- SANCHEZ, Ricardo Miguel | ANAYA, Daniel y PONS, María Eugenia | OCARANZA | Utilización de agregados reciclados provenientes de residuos de construcción y demolición (RCD) en bases y sub- bases granulares para pavimentos de carreteras
+- TAPIA, Sergio Fernando | BARLEK, José Rodolfo | PIHUALA | Evaluación y rehabilitación de la superestructura de un puente metálico
+- TEPLITZKY, Santiago Ezequiel | SFER, Domingo | – | Análisis numérico del comportamiento del hormigón
+- TULA ROVALETTI, Guillermo | BENITO, Raúl Dámaso | – | Micropilotes a tracción
+
+- Año 2011 (22 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ALMENAR, Martín Ernesto | SFER, Domingo | SANTUCHO | Caracterización Mécanica del Hormigón Reforzado con Fibras
+- ARAUJO, Ana Cecilia | PALAZZI, Silvia B. | ROSA SOLER | Diagnóstico de la situación actual del manejo, uso y vertido de los residuos de construcción y demolición en el municipio de san miguel de Tucumán
+- BARLEK MENDOZA, Pablo Mariano | GALINDEZ, Enrique E. | – | Proyecto de rehabilitación sísmica del edificio del Hospital Avellaneda
+- BAUMANN, Nicolás | AREVALO, Ricardo Atilio | – | Anteproyecto de abastecimiento de agua potable a la localidad de la Costa II – Tafi del Valle
+- CARABAJAL, Juan Carabajal | GIMENEZ, Cecilia del Valle | – | Diseño de la intersección R. N. Nº9 y acceso a la ciudad de Trancas – Intersección a distinto nivel
+- CHAVANNE, Jorge Gaspar | CESANO, Sergio | NOFAL | Estudio, diseño y proceso constructivo de una submuración en San Miguel de Tucumán
+- CORREA MEDINA, Pablo | PAGANI, Sergio | – | Análisis de un sistema de cimentación combinado de platea y pilotes
+- CRUZ, Horacio Marcelo | GALINDEZ, Enrique E. | – | Diseño sismorresistente de un edificio con estructura metálica y núcleo de hormigón
+- DANNA, Javier Alejandro | PEREZ, Gustavo A. | – | Estudios de puentes integrales – Posibilidades de construcción en Argentina
+- FREM BESTANI, Carlos Alberto | GALINDEZ, Enrique E. | – | Estudio del comportamiento sismorresistente de pórticos de Hº Aº con mampostería de relleno para edificios de baja y mediana altura
+- GAINZA CORDOBA, Edgardo Gustavo | CESANO, Sergio | – | Uso de barras de polimeros reforzados con fibras en el hormigón armado
+- KONEVKY, Daniel Nicolás | PEREZ, Gustavo | – | Evaluación de la vulnerabilidad sísmica de puentes existentes
+- LABANDA, Nicolas Agustin | LUCCIONI, Bibiana | – | Eficiencia de sistemas de protección construidos con HRF
+- MARTINEZ PARDO, Agustín | GIMENEZ, Celia | – | Diseño de distribuidor de tránsito en la intersección de R.P. Nº 307 y acceso a Santa Lucia
+- NOFAL, Matías Horacio | CESANO, Sergio | CHAVANNE | Estudio, diseño y proceso constructivo de una submuración en San Miguel de Tucumán
+- NANNI, María Florencia | PAZ, Roger H. | – | Estudio de erosión y propuesta de protección de las pilas del puente sobre el Rio Gastona
+- ROSA SOLER, Luz Maria | PALAZZI, Silvia | ARAUJO | Diagnóstico de la situación actual del manejo, uso y vertido de los residuos de construcción y demolición en el municipio de san miguel de Tucumán
+- SANTUCHO, Exequiel Miguel Angel | SFER, Domingo | ALMENAR | Caracterización Mécanica del Hormigón Reforzado con Fibras
+- SOTO, Julián Martin | DIAZ, Leandro | – | Sistema de abastecimiento de agua potable para las localidades de Alta Gracia, El Timbo Nuevo y La Ciénaga
+- SOUBIE, Walter Edgardo | GIMENEZ, Celia del Valle | – | Diseño de la intersección R. N. Nº 9 y acceso a la ciudad de Trancas
+- TOLABA, Nery Pedro | PONS, María Eugenia y PAGANI, Sergio | – | Proyecto de la cimentación de una chimenea industrial
+- VIOLA, Álvaro Javier | ROBLEDO, Guillermo | – | Diseño, calculo dimensionamiento de la estructura metálica para un edificio en San Miguel de Tucumán
+
+- Año 2010 (13 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ACHAVAL, Nora Karina | PALAZZI, Silvia B. | – | Hormigón autocompactante con residuo industrial puzolanico
+- AGUIRRE, Héctor David | PAZ, Roger H. | – | Proyecto de desvió de caudales de crecientes del Rio Chirimayo al Rio Gastona en Alpachiri
+- ALDERETES, Ezequiel José | PAZ, Hugo Roger | ITURRE, Martin | Proyecto de ampliación de red de desagüe pluvial de colector existente, calle Santiago San Miguel de Tucumán
+- BAEZ, Agostina | KATZ, Monica C. | – | Ruta 307: diseño de travesía urbana y accesos a Tafi del Valle
+- BAZZANO, Flavia | PAZ, Roger H. | – | Análisis dinámico de tormentas extremas en el gran San Migue de Tucumán
+- COSSIO, Jorge | PAGANI, Sergio | – | Calculo estructural de una torre de alta tensión
+- DAZIANO, Maria Alejandra | PAZ, Roger | – | Diseño de dispositivos de control de fondo en cauces de fuerte pendiente
+- ITURRE, Mario Desen | BENITO, Raúl Dámaso | PEREYRA CARRERAS | Micropilotes de hormigón armado suelo-cementados
+- ITURRE, Martin Nicolás | PAZ, Hugo Roger | ALDERETES | Proyecto de ampliación de red de desagüe pluvial de colector existente, calle Santiago San Miguel de Tucumán
+- LUCERO, Javier Bernardo | SFER, Domingo | – | Análisis Teórico Computacional del Comportamiento del Hormigón Armado Solicitado por Esfuerzos de Punzonado
+- MAURIN, Claudio Fernando | BARLEK, Rodolfo | – | Evaluación y rehabilitación de un puente metálico
+- PEREYRA CARRERAS, Cristian Amadeo | BENITO, Raúl Dámaso | ITURRE, Mario | Micropilotes de hormigón armado suelo-cementados
+- RUIZ, Luis Fernando | PASCUAL, Alberto | – | Estimación de la resistencia del hormigón mediante ensayos no destructivos
+
+- Año 2009 (5 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ALTAMIRANDA, Roque G. | BENITO, Raúl Dámaso | DIAZ | Caracterización al corte del hormigón con fibras
+- ARAMAYO, Oscar Agustín | PAGANI, Sergio y PONS, María Eugenia | – | Puente colgante peatonal en Villa Nougues
+- BLANCA, Alberto Daniel | GALINDEZ, Enrique E. | – | Diseño sísmico de edificios bajos con ductilidad limitada
+- DIAZ, Pablo S. | BENITO, Raúl Dámaso | ALTAMIRANDA | Caracterización al corte del hormigón con fibras
+- VILLEGAS, Osman Ezequiel | GUTIERREZ, Sergio E. | – | Análisis experimental del punzonado en losas de hormigón armado
+
+- Año 2008 (9 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- BLANCH, J. Eduardo | MARTEL, Eduardo | MONGELLI | Análisis estructural para variantes en Ruta Provincial Nº 307, KM 30.5 – Fin del Mundo
+- CASALE, Martin Jesus | PASCUAL, P. Alberto | – | Refuerzo con fibras de carbono para esfuerzos cortantes en vigas de hormigón armado
+- GARCIA, Mauricio Guillermo | SFER, Domingo | – | Caracterización de la resistencia al corte del hormigón
+- ISAS PEDRAZA, Daniel Rodrigo | PALAZZI, Silvia B. | – | Hormigón autocompactante para prefabricación industrial
+- ISLA, Facundo | SFER, Domingo | – | Estudio Analitico y Experimental de Punzonado
+- MONGELLI, H. Gonzalo | MARTEL, Eduardo | BLANCH | Análisis estructural para variantes en Ruta Provincial Nº 307, KM 30.5 – Fin del Mundo
+- PAPADAKIS, Jorge Antonio | GALINDEZ, Enrique E. | – | Prototipo de vivienda de mampostería de suelo – Cal puzolana para zonas rurales
+- RUIZ, Alberto Cesar | PAGANI, Sergio | – | Fundaciones de máquinas – Análisis y dimensionado de la cimentación de una centrifuga
+- SCHIAVA, Ricardo Alejandro | PAGANI, Sergio | – | Diseño y cálculo de las cimentaciones del puente sobre el canal San Martin
+
+- Año 2007 (7 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- CONDORI, Raúl David | RODRIGUEZ, Carlos | GOYECHEA | Rehabilitación y refuerzo de mampostería mediante la utilización de revoque armado
+- ENCINAS GALDO, Jorge Daniel | ETSE, Guillermo | – | Teorías constitutivas elastoplasticas y análisis computacional del comportamiento mecánico del hormigón
+- GOYECHEA, Claudio Bruno | RODRIGUEZ, Carlos | CONDORI | Rehabilitación y refuerzo de mampostería mediante la utilización de revoque armado
+- MAMANI, Juan Carlos | DOMIAN, José E | – | Diseño y anteproyecto de una planta industrial de procesamiento de lana de ovinos y camélidos y su prefactibilidad económica
+- MONTERRUBIO, Pedro Daniel | GIMENEZ, Celia | – | Diseño de una variante del espesor estructural de una carretera
+- PARRA, Vicente de Jesús | DOMIAN, José E. | – | Proyecto de rehabilitación de la vieja toma de agua de Villa Nougues
+- USANDIVARAS MANOFF, Wanda | PEREZ, Gustavo | – | Puente pretensado en RN Nº 38 sobre el Rio Medina
+
+- Año 2006 (9 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- BIGLIARDO, Diego Alberto | GIMENEZ, Celia | – | Control en la ejecución de la obra: Malla 408 D Ruta Nac. Nº 157 – Tramo: Acceso a Frías – Empalme R. P. Nº 329, Monteagudo, Prov. de Sgo. Del Estero
+- CORTEZ, Eduardo Martin | GUTIERREZ, Sergio E. | – | Análisis teórico computacional del comportamiento del hormigón solicitado por esfuerzos de corte a través del ensayo de Luong
+- GERBASONI, Gustavo | DIAZ, Leandro | IBÑEZ | Aprovechamiento del rio El Mollar con fines de riego y provisión de agua potable
+- IBÑEZ, Walter | DIAZ, Leandro | GERBASONI | Aprovechamiento del rio El Mollar con fines de riego y provisión de agua potable
+- LUCERO, Enrique Mauricio | BENITO, Raúl Dámaso | OLIVER | Protección y mantenimiento de estructuras de hormigón
+- NIKLISON, Alejandro | BENITO, Raúl Dámaso | RODRIGUEZ | Diseño y cálculo de un puente atirantado asimétrico de Hº Aº
+- OLIVER, Marcelo Javier | BENITO, Raúl Dámaso | LUCERO | Protección y mantenimiento de estructuras de hormigón
+- RODRIGUEZ, Fernando | BENITO, Raúl Dámaso | NIKLISON | Diseño y cálculo de un puente atirantado asimétrico de Hº Aº
+- RODRIGUEZ, Luis Aníbal | DIAZ, Leandro | – | Estudio de erosión en lechos cohesivos desnudos y con vegetación, sometidos a la acción de las corrientes
+
+- Año 2005 (10 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ARAOZ, Gabriel Francisco | LUCCIONI, Bibiana | – | Influencia del modelo de cálculo en los resultados del análisis sísmico de estructuras
+- ARCE, W. Gustavo | DOMIAN, José | URZAGASTI | Plan integral de gestión ambiental de residuos sólidos domiciliarios para el gran San Miguel de Tucumán
+- CHALON, S. Ignacio | SFER, Domingo | – | Análisis experimental del comportamiento del hormigón solicitado por esfuerzos de corte a través del ensayo de Luong
+- ESTANCIERO, Daniel Alejandro | AREVALO, Atilio | – | Estudios preliminares y proyectos de colectores cloacales para Bajo Hondo en San Miguel de Tucumán
+- GARCIA, Carlos Guillermo | GRELLET, Julio | ROJAS | Caculo de la estructura de cubierta para aeropuerto internacional
+- MERLO, Ángel Ariel | BENITO, Raúl Dámaso | – | Comportamiento de refuerzos para esfuerzos cortantes en piezas de hormigón armado
+- MOK, Carlos Gustavo | PALAZZI, Silvia | – | Prototipo de estructuras prefabricadas, un ejemplo de la generación de empresas en el departamento de construcciones y obras civiles
+- OLLAZE, Adolfo Esteban | GRELLET, Julio | – | Puente metálico en arco
+- ROJAS, Christian Marcelo | GRELLET, Julio | GARCIA | Caculo de la estructura de cubierta para aeropuerto internacional
+- URZAGASTI, F. Gustavo | DOMIAN, José | ARCE | Plan integral de gestión ambiental de residuos sólidos domiciliarios para el gran San Miguel de Tucumán
+
+- Año 2004 (6 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- BENITO, Florencio Raúl | PASCUAL, P. Alberto | – | Longitud de anclaje efectiva en refuerzos metálicos de elementos de hormigón armado
+- CARABAJAL, Eduardo M. | DOMIAN, José | ROMERO y DIVIZA | Estudios preliminares, estudios de alternativas y anteproyectos de colectores cloacales, obras de depuración y evaluación final al curso receptor de la ciudad de Simoca
+- DIVIZA, José A. | DOMIAN, José | CARABAJAL y ROMERO | Estudios preliminares, estudios de alternativas y anteproyectos de colectores cloacales, obras de depuración y evaluación final al curso receptor de la ciudad de Simoca
+- JULIAN, Miguel Angel | PAGANI, Sergio y MARTEL, Eduardo | – | Análisis y dimensionado de la fundación de un centro de mecanizado
+- NORNIELLA, Luis Alberto | ROBLEDO, Guillermo | – | Cerramiento y tratamiento para la aclimatación de la pileta del complejo Teniente Ledesma
+- ROMERO, Ramiro F. | DOMIAN, José | CARABAJAL y DIVIZA | Estudios preliminares, estudios de alternativas y anteproyectos de colectores cloacales, obras de depuración y evaluación final al curso receptor de la ciudad de Simoca
+
+- Año 2003 (2 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ARIAS, Cristina del Valle | PALAZZI, Silvia | – | Recomendaciones complementarias al CIRSOC 201-2002 para la utilización de agregados de Tucumán reactivos a la reacción álcalis sílice en estructuras de hormigón
+- MACCIO, Silvio Sebastián | GALINDEZ, Enrique E. | – | Viguetas doble T de madera para estructuras de viviendas
+
+- Año 2002 (5 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- ESPECHE, Dante Ariel | GALINDEZ, Enrique E. | – | Diseño sísmico por capacidad de pórticos de hormigón armado
+- GIMENEZ, Jose Ramon | GUTIERREZ, Sergio E. | – | Diseño y cálculo de un puente carretero de dos tramos en hormigón pretensado
+- MIRANDA, Sergio Daniel | KATZ, Mónica Cecilia | – | Plan de control de tránsito Ruta Nacional 38 tramo Tucumán – Catamarca
+- SALINAS, Edgardo Miguel | GRELLET, Julio | – | Diseño y cálculo de una nave industrial
+- PILIPONSKY, Sebastian | BLANCA, Rafael y MALINAR, Luis M. | – | Evaluación Técnica – Económica Financiera de las variantes propuestas por D.P.V. para la obra “Fin del mundo”
+
+- Año 2001 (2 egresados)
+- Egresado | Tutor | Grupo con | Tema | Resumen
+- DEFANT, María Fernanda | PALAZZI, Silvia B. | PADILLA | Prefabricación industrial de elementos estructurales de hormigón. Mezclas alternativas
+- PADILLA, Patricio S. | PALAZZI, Silvia B. | DEFANT | Prefabricación industrial de elementos estructurales de hormigón. Mezclas alternativas

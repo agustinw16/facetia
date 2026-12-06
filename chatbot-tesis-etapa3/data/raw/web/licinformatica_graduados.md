@@ -1,0 +1,43 @@
+# Graduados de Licenciatura en Informática
+Fuente: https://www.facet.unt.edu.ar/licinformatica/graduados/
+Ultima modificacion en la web: 18/06/2026
+
+- Ord: | Nombre | Año Egreso | Nombre Empresa | Ubicación Empresa | Puesto/Tarea | ¿Emprendimiento propio? | Posgrado
+- 38 | Cattaneo Elio Mateo | 2024
+- 37 | Burgos Javier Nicolas | 2024
+- 36 | Quispe Alejandra Ivana | 2023
+- 35 | Lobo Colombres Josefina | 2023
+- 34 | Casares Ignacio | 2022
+- 33 | Cortes Juan Pablo Benjamín | 2022 | UNT (Desde 2025) Microsoft (2023 – 2024) Santander Tecnología Argentina (2022) Exo (2021 – 2022) | Argentina Canadá Argentina | Docente Software Engineer Data Engineer Junior Backend Developer | Sí | –
+- 32 | Cáceres Luis Fernando | 2022
+- 31 | Lopez Luis Patricio | 2022
+- 30 | Delorme Guadalupe María | 2020
+- 29 | Dominguez Victor Gerardo | 2019 | Seat-Code (desde 2025) Hampden (2025) Ineco (2024 – 2025) | España España España | Ingeniero de Datos Consultor técnico Consultor de datos | Master of Business Administration (Politécnica de Madrid)
+- 28 | Coello Cabrera Juan José | 2019
+- 27 | Ruiz Myriam Noemí del Valle | 2019 | UNT (desde 2014) | Argentina | Docente | No | Estudiante de Maestría en Electrónica (UNT)
+- 26 | Graña Javier | 2018 | Especialista en Integración de Tecnologías Informáticas (UNT)
+- 25 | Torres Escobar Christian Rene | 2018
+- 24 | Melucci Daniel Horacio | 2018
+- 23 | Albarracin Leonardo Miguel | 2017 | Doctor en Ciencias Biológicas
+- 22 | José Gustavo Ariel | 2016
+- 21 | Mendez Elizabeth del Valle | 2016
+- 20 | Flores César Leonel | 2015
+- 19 | Singh Daniel Fernando | 2014
+- 18 | Barraza Fátima Gabriela | 2013
+- 17 | Velázquez Mariela Anabel | 2013
+- 16 | Danna Carlos Agustín | 2013 | Game Design Masters of Science Degree in Game Development (Full Sail University)
+- 15 | Gil Romero Silvina Valeria | 2013
+- 14 | Galvan Osvaldo Ariel | 2013
+- 13 | Rodríguez José Antonio | 2012
+- 12 | Pérez David Emanuel | 2012
+- 11 | Medina Naessens Sebastián Patricio | 2012
+- 10 | Namour Jorge Habib | 2012 | Doctor en Ciencias Exactas (UNT)
+- 9 | Cruz Diana Leticia del Rosario | 2011
+- 8 | Ale Levin Paula Gabriela | 2010 | Especialización Superior en Educación y TIC (Ministerio de Educación – Tucumán)
+- 7 | Valdecantos Héctor Adrián | 2010 | Master of Science (MS) in Software Engineering (Rochester Institute of Technology)
+- 6 | Lajud Alejandro Antonio | 2010
+- 5 | Molina María Graciela | 2010 | Doctora en Ciencias Exactas (UNT)
+- 4 | Morales Fabricio Rubén | 2010
+- 3 | Monteros Jesús Manuel | 2010
+- 2 | Werenitzky Curia Maria Cristina | 2010
+- 1 | Torres Gritti Luis Enzo | 2010
