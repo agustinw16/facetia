@@ -193,9 +193,16 @@ CHROMA_COLLECTION = os.getenv("CHROMA_COLLECTION", "conocimiento_facultad")
 "top-K": las K piezas de informacion mas parecidas a la pregunta.
 - Muy pocos (K=1): podes perder contexto.
 - Muchos (K=10): metes ruido y gastas mas tokens en el LLM.
-K=4 es un buen equilibrio para FAQ.
+
+K=4 fue un buen equilibrio para FAQ mientras la base tenia ~150 chunks (solo
+facet_info_general.txt + las paginas principales). Al sumar los 26 subsitios de
+carreras (Etapa de ingesta web, paso 3), la base paso a ~800 chunks, con muchas
+paginas de "plan de estudios" de distintas carreras compitiendo entre si por
+vocabulario parecido (Materia | Horas | Codigo). Con K=4 el chunk correcto a
+veces queda afuera del top-K por culpa de esa competencia. K=8 le da mas margen
+sin disparar demasiado el costo (cada chunk es texto chico).
 '''
-RAG_TOP_K = int(os.getenv("RAG_TOP_K", 4))
+RAG_TOP_K = int(os.getenv("RAG_TOP_K", 8))
 
 # === MEMORIA CONVERSACIONAL (NUEVO EN ETAPA 3) ===
 
