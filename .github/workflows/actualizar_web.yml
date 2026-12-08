@@ -1,9 +1,13 @@
 name: Actualizar web FACET
 
 on:
-  schedule:
-    # GitHub usa hora UTC: viernes 21:00 en Argentina = sabado 00:00 UTC.
-    - cron: "0 0 * * 6"
+  # El "schedule" automatico quedo DESACTIVADO: el servidor de la FACET bloquea
+  # las conexiones desde las IPs de GitHub Actions (timeout de red, confirmado
+  # el 2026-12). Se puede seguir corriendo a mano con "Run workflow", pero va a
+  # fallar igual mientras exista ese bloqueo. Si en el futuro se destraba,
+  # descomentar las dos lineas de abajo para volver a activar el viernes.
+  # schedule:
+  #   - cron: "0 0 * * 6"
   workflow_dispatch: {}
 
 permissions:
