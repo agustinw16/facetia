@@ -22,7 +22,7 @@ jobs:
       - name: Instalar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11.9"
+          python-version: "3.11"
 
       - name: Instalar dependencias necesarias
         run: pip install requests==2.32.3 beautifulsoup4==4.12.3
