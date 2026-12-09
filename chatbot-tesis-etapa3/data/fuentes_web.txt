@@ -650,3 +650,5 @@ https://www.facet.unt.edu.ar/ingreso/contacto/                                  
 https://www.facet.unt.edu.ar/ingreso/preguntas-frecuentes/                                            # Preguntas Frecuentes | act. 2026-08-24 | 600 palabras
 https://www.facet.unt.edu.ar/ingreso/instancias/                                                      # Instancias | act. 2026-11-11 | 490 palabras
 https://www.facet.unt.edu.ar/ingreso/                                                                 # Página de Inicio | act. 2026-12-01 | 658 palabras
+# https://www.facet.unt.edu.ar/cic/egresados/                                                           # egresados | act. 2026-12-08 | 312 palabras
+# https://www.facet.unt.edu.ar/cic/                                                                     # Inicio | act. 2026-12-08 | 32 palabras
